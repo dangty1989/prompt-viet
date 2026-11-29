@@ -52,6 +52,12 @@ function filterQuery(category: string, platform: string) {
 export default function Home() {
   const categories = useMemo(() => ["all", ...new Set(prompts.map((p) => p.category))], [])
   const platforms = useMemo(() => ["all", ...allPlatforms], [])
+  // Precompute số prompt mỗi danh mục 1 lần, tránh filter lại toàn bộ mảng cho từng mục.
+  const categoryCounts = useMemo(() => {
+    const counts = new Map<string, number>()
+    for (const p of prompts) counts.set(p.category, (counts.get(p.category) ?? 0) + 1)
+    return counts
+  }, [])
 
   // Lift category/platform state to parent so sidebar links can control filter.
   // Khởi tạo "all" rồi đọc URL trong effect: đọc window ngay trong useState sẽ lệch
@@ -257,7 +263,7 @@ export default function Home() {
                           <span className="mr-2" aria-hidden="true">{emojiFor(cat)}</span>
                           {cat}
                           <span className="float-right text-xs opacity-60">
-                            {prompts.filter(p => p.category === cat).length}
+                            {categoryCounts.get(cat) ?? 0}
                           </span>
                         </button>
                       </li>
