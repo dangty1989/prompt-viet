@@ -9,7 +9,7 @@ import { SearchFilter } from "@/components/SearchFilter"
 import { PromptCard } from "@/components/PromptCard"
 import { ContactInfo } from "@/components/ContactInfo"
 import { SupportSection } from "@/components/SupportSection"
-import { siteLinks } from "@/config/site"
+import { siteLinks, siteUrl } from "@/config/site"
 
 const ITEMS_PER_PAGE = 50
 
@@ -32,6 +32,30 @@ const CATEGORY_EMOJI: Record<string, string> = {
 }
 
 const emojiFor = (category: string) => CATEGORY_EMOJI[category] ?? "📝"
+
+/** Câu hỏi thường gặp — vừa hiển thị cho người đọc, vừa đưa vào FAQPage JSON-LD. */
+const FAQ_ITEMS: { q: string; a: string }[] = [
+  {
+    q: "Prompt Việt là gì?",
+    a: "Prompt Việt là thư viện prompt tiếng Việt miễn phí cho ChatGPT, Gemini và Google Workspace. Mỗi prompt được viết và chỉnh lại cho tiếng Việt, kèm danh mục và nền tảng gợi ý.",
+  },
+  {
+    q: "Làm sao để dùng một prompt?",
+    a: "Chọn danh mục hoặc tìm theo từ khoá, bấm vào thẻ để đọc đầy đủ, rồi bấm “Sao chép” và dán vào ô chat của ChatGPT hoặc Gemini.",
+  },
+  {
+    q: "Dùng Prompt Việt có mất phí không?",
+    a: "Không. Toàn bộ prompt miễn phí, không cần đăng ký tài khoản.",
+  },
+  {
+    q: "Prompt có dùng được cho cả ChatGPT và Gemini không?",
+    a: "Phần lớn prompt dùng được cho nhiều nền tảng; mỗi thẻ ghi rõ nền tảng phù hợp để bạn chọn.",
+  },
+  {
+    q: "Làm sao đóng góp prompt của tôi?",
+    a: "Bạn có thể gửi qua GitHub — mở Pull Request hoặc tạo Issue trên repo của dự án; tên bạn sẽ được ghi trên thẻ prompt.",
+  },
+]
 
 /** Đọc filter từ URL (?category=&platform=) để link chia sẻ / back-forward hoạt động. */
 function readFilterFromUrl(param: string, allowed: string[]): string {
@@ -133,8 +157,52 @@ export default function Home() {
     })
   }, [])
 
+  // Structured data: giúp Google hiểu đây là thư viện prompt (WebSite + ItemList).
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        url: siteUrl,
+        name: "Prompt Việt",
+        description:
+          "Thư viện prompt tiếng Việt cho ChatGPT, Gemini và Google Workspace, tìm theo danh mục rồi sao chép một lần bấm.",
+        inLanguage: "vi",
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${siteUrl}/#prompts`,
+        name: "Thư viện prompt tiếng Việt",
+        numberOfItems: prompts.length,
+        itemListElement: prompts.map((p: Prompt, i: number) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          item: {
+            "@type": "CreativeWork",
+            name: p.title,
+            url: `${siteUrl}/prompt/${p.id}/`,
+          },
+        })),
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${siteUrl}/#faq`,
+        mainEntity: FAQ_ITEMS.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      },
+    ],
+  }
+
   return (
     <main className="flex-1 min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
       {/* Hero Section */}
       <section className="relative py-16 sm:py-24 lg:py-28 bg-[rgb(var(--color-background))] border-b border-border">
         <div className="container">
@@ -358,6 +426,34 @@ export default function Home() {
                 </p>
               )}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section id="faq" className="section bg-background border-t border-border">
+        <div className="container max-w-3xl">
+          <h2 className="heading-2 mb-2 text-center text-foreground">Câu hỏi thường gặp</h2>
+          <p className="body text-muted-foreground text-center mb-10 text-pretty">
+            Những điều cần biết trước khi dùng thư viện prompt.
+          </p>
+          <div className="space-y-3">
+            {FAQ_ITEMS.map((f, i) => (
+              <details key={i} className="card group p-0 overflow-hidden">
+                <summary className="cursor-pointer list-none flex items-center justify-between gap-4 p-5 font-medium text-foreground [&::-webkit-details-marker]:hidden">
+                  <span>{f.q}</span>
+                  <span
+                    aria-hidden="true"
+                    className="shrink-0 text-muted-foreground transition-transform duration-200 group-open:rotate-45"
+                  >
+                    ＋
+                  </span>
+                </summary>
+                <div className="px-5 pb-5 -mt-1 body-sm leading-relaxed text-muted-foreground">
+                  {f.a}
+                </div>
+              </details>
+            ))}
           </div>
         </div>
       </section>

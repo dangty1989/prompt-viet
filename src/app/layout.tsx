@@ -26,6 +26,9 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  alternates: {
+    canonical: "/",
+  },
   title: {
     default: "Prompt Việt: thư viện prompt tiếng Việt cho ChatGPT, Gemini",
     template: "%s | Prompt Việt",
