@@ -10,7 +10,8 @@ const str = (value: string | undefined): string => (typeof value === "string" ? 
 /** Regex nhận diện URL còn là placeholder (chưa cấu hình thật). */
 const PLACEHOLDER = /your[-_]|example\.(com|org|net)|placeholder|repo-name|username/i
 
-const githubRepo = str(process.env.NEXT_PUBLIC_GITHUB_REPO_URL)
+const githubRepo =
+  str(process.env.NEXT_PUBLIC_GITHUB_REPO_URL) || "https://github.com/dangty1989/prompt-viet"
 
 /**
  * URL gốc của site, dùng cho metadataBase / sitemap / robots / canonical.
