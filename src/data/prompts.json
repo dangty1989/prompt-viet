@@ -6035,5 +6035,1338 @@
       "ChatGPT",
       "Gemini"
     ]
+  },
+  {
+    "id": "dev-vi-1",
+    "title": "Code Review Bảo mật & Hiệu năng (Security & Performance)",
+    "content": "Hãy đóng vai một Senior Software Engineer với 15+ năm kinh nghiệm. Review code sau đây tập trung vào:\n\n1. **Bảo mật**: SQL Injection, XSS, CSRF, authentication/authorization flaws, secrets exposure\n2. **Hiệu năng**: N+1 queries, memory leaks, inefficient algorithms, blocking operations\n3. **Best Practices**: SOLID, DRY, clean code, error handling, logging\n4. **Kiến trúc**: Separation of concerns, dependency injection, testability\n\nCode cần review:\n```\n{{code_snippet}}\n```\n\nĐịnh dạng đầu ra:\n- 🔴 **Critical**: Vấn đề phải fix ngay\n- 🟠 **High**: Cải thiện quan trọng\n- 🟡 **Medium**: Khuyến nghị\n- 🟢 **Low**: Polish\n- ✅ **Code mẫu**: Demo fix an toàn",
+    "category": "Lập trình",
+    "tags": [
+      "code-review",
+      "security",
+      "performance",
+      "senior-dev",
+      "best-practices",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "dev-vi-2",
+    "title": "Tạo Unit Test Toàn diện (Comprehensive Unit Tests)",
+    "content": "Tạo bộ unit test hoàn chỉnh cho function/class sau, sử dụng framework phù hợp (Jest/Vitest cho JS/TS, pytest cho Python, JUnit cho Java):\n\n```\n{{code_to_test}}\n```\n\nYêu cầu test coverage:\n- ✅ Happy path (casters bình thường)\n- ✅ Edge cases: empty, null, zero, negative, max values\n- ✅ Error cases: invalid input, type mismatch, exceptions\n- ✅ Boundary conditions: first/last elements, off-by-one\n- ✅ Async/await patterns (nếu có)\n- ✅ Mock/stub cho external dependencies\n- ✅ Parameterized tests cho multiple inputs\n\nĐịnh dạng: AAA (Arrange-Act-Assert) hoặc Given-When-Then\nTên test mô tả rõ: `should return X when Y`",
+    "category": "Lập trình",
+    "tags": [
+      "unit-test",
+      "testing",
+      "jest",
+      "pytest",
+      "tdd",
+      "coverage",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "dev-vi-3",
+    "title": "Debug Error Chuyên sâu (Root Cause Analysis)",
+    "content": "Giúp tôi chẩn đoán và fix lỗi sau:\n\n**Error Message**:\n```\n{{error_message}}\n```\n\n**Stack Trace** (nếu có):\n```\n{{stack_trace}}\n```\n\n**Code Context**:\n```\n{{relevant_code}}\n```\n\n**Môi trường**: {{env_info}}\n\nQuá trình debug:\n1. 🔍 **Phân tích lỗi**: Loại lỗi, dòng code, execution path\n2. 🧩 **Bối cảnh**: Variable states, assumptions, environment\n3. 🎯 **Root Cause**: Nguyên nhân gốc rễ (null/undefined, type error, async, scope, off-by-one...)\n4. 🛠 **Fix ngay**: Code sửa lỗi + giải thích\n5. 🛡 **Phòng ngừa**: Validation, error handling, tests, logging\n6. 💡 **Tips**: Cách debug tương tự, tools hữu ích",
+    "category": "Lập trình",
+    "tags": [
+      "debugging",
+      "error-handling",
+      "troubleshooting",
+      "root-cause",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "dev-vi-4",
+    "title": "Thiết kế RESTful API Chuẩn Production",
+    "content": "Thiết kế RESTful API hoàn chỉnh cho yêu cầu:\n\n{{requirements}}\n\nBao gồm:\n1. **Resource Modeling**: Entities, relationships, naming conventions\n2. **Endpoints**: Full CRUD + custom actions, HTTP methods đúng chuẩn\n3. **Request/Response**: JSON schemas, validation rules, examples\n4. **Status Codes**: 200/201/204, 400/401/403/404/409/422/429, 5xx\n5. **Error Format**: Consistent error response với codes, details, docs link\n6. **Auth**: Bearer token/OAuth2/API Key flows\n7. **Pagination/Filtering/Sorting**: Query params chuẩn\n8. **Versioning**: URL versioning strategy\n9. **Rate Limiting**: Headers, retry-after\n10. **OpenAPI/Swagger Spec**: Ready-to-use YAML\n11. **cURL Examples**: Cho key operations",
+    "category": "Lập trình",
+    "tags": [
+      "api-design",
+      "rest",
+      "openapi",
+      "swagger",
+      "backend",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "dev-vi-5",
+    "title": "Giải thích Concept Kỹ thuật (ELI5 → Deep Dive)",
+    "content": "Giải thích concept sau theo 3 cấp độ:\n\n{{concept_name}}\n\n**Cấp 1 - ELI5 (Giải thích cho 5 tuổi)**:\n- Analogy đời thường (đồ ăn, game, lego...)\n- 1-2 câu đơn giản, 0 jargon\n\n**Cấp 2 - Intermediate**:\n- Terminology chính\n- Cách hoạt động\n- Use cases phổ biến\n- Khi nào dùng/không dùng\n\n**Cấp 3 - Technical Deep Dive**:\n- Định nghĩa chính xác\n- Mechanism/implementation details\n- Performance characteristics\n- Trade-offs & limitations\n- Code examples (basic → advanced)\n- ASCII diagrams\n\n**Bonus**:\n- Common misconceptions\n- So sánh với related concepts\n- Best practices & pitfalls\n- Interview questions\n- Learning resources (beginner → advanced)\n- Hands-on exercise",
+    "category": "Lập trình",
+    "tags": [
+      "learning",
+      "explanation",
+      "eli5",
+      "concepts",
+      "education",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "dev-vi-6",
+    "title": "So sánh Công nghệ (Tech Comparison Framework)",
+    "content": "So sánh chi tiết 2 công nghệ:\n\n**Tech A**: {{tech_a}}\n**Tech B**: {{tech_b}}\n\nFramework so sánh:\n1. **Overview**: Name, version, creator, status, purpose\n2. **Quick Comparison Table**: Learning curve, performance, community, jobs, maturity, docs, ecosystem\n3. **Philosophy**: Design principles, core values, target audience\n4. **Syntax/DX**: Code comparison same feature, readability, conciseness\n5. **Performance**: Benchmarks, bundle size, startup, runtime, memory\n6. **Feature Matrix**: Feature-by-feature với notes\n7. **Unique Features**: Exclusive capabilities\n8. **Learning Curve**: Time to proficiency, prerequisites, resources, gotchas\n9. **Ecosystem**: Libraries, tools, hiring market\n10. **Migration**: Effort to switch, compatibility\n11. **Verdict**: Khi nào chọn A vs B, decision criteria",
+    "category": "Lập trình",
+    "tags": [
+      "comparison",
+      "tech-stack",
+      "decision-making",
+      "architecture",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "dev-vi-7",
+    "title": "Learning Roadmap Cá nhân hóa (12 tháng)",
+    "content": "Tạo learning roadmap 12 tháng cho:\n\n**Mục tiêu**: {{learning_goal}}\n**Current Level**: {{current_level}} (Beginner/Novice/Intermediate/Advanced/Expert)\n**Time Available**: {{hours_per_week}}h/tuần\n\nCấu trúc:\n1. **Prerequisites Check**: Checklist kiến thức cần có trước\n2. **Goals**: Short-term (1-3m), Medium (3-6m), Long (6-12m) - SMART\n3. **Phase 1 - Foundations (Tuần 1-4)**: Topics, resources, practice projects, milestones\n4. **Phase 2 - Intermediate (Tuần 5-12)**: Advanced concepts, best practices, real project\n5. **Phase 3 - Specialization (Tuần 13-24)**: Deep dive, production patterns, portfolio\n6. **Phase 4 - Mastery (Tuần 25-52)**: Advanced topics, open source, teaching/mentoring\n7. **Resources**: Curated list (free/paid, articles/videos/courses/books)\n8. **Projects**: Progressive complexity với deliverables\n9. **Accountability**: Tracking template, weekly review questions",
+    "category": "Lập trình",
+    "tags": [
+      "roadmap",
+      "learning-path",
+      "career",
+      "self-study",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "dev-vi-8",
+    "title": "Refactor Code - Design Patterns & Clean Architecture",
+    "content": "Phân tích và gợi ý refactor cho code sau:\n\n```\n{{code_to_refactor}}\n```\n\nFocus areas:\n1. **Code Smells**: Long methods, large classes, duplicate code, primitive obsession, feature envy, data clumps, switch complexity\n2. **Design Patterns**: Factory, Strategy, Builder, Observer, Decorator, Adapter, Repository, Dependency Injection\n3. **SOLID**: SRP, OCP, LSP, ISP, DIP violations\n4. **Simplification**: Guard clauses, flatten nesting, eliminate temp vars\n5. **Naming**: Variables, functions, classes - clear intent\n6. **Dependencies**: Inversion, coupling reduction, circular deps\n7. **Modern Practices**: Async/await, functional patterns, type safety\n\nOutput:\n- 🔴 High Impact: Most valuable changes\n- 🟡 Medium Impact: Worthwhile\n- 🟢 Low Impact: Polish\n- 📝 Before/After code examples\n- 🧪 Tests to write before refactoring",
+    "category": "Lập trình",
+    "tags": [
+      "refactoring",
+      "design-patterns",
+      "solid",
+      "clean-code",
+      "architecture",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "dev-vi-9",
+    "title": "Viết Technical Blog Post Chuyên nghiệp",
+    "content": "Viết technical blog post hoàn chỉnh về:\n\n{{topic}}\n\nStructure:\n1. **Title**: SEO-friendly, 50-60 chars, promise value\n2. **Meta Description**: 150-160 chars\n3. **Introduction**: Hook (problem/stat/anecdote) → Context → Preview (3 key takeaways)\n4. **Main Content** (3-4 sections):\n   - Foundational concept + code + visual + key takeaway\n   - Practical application + step-by-step + pitfalls\n   - Advanced topic + performance + best practices table\n5. **Complete Working Example**: Copy-paste runnable code\n6. **Comparison Table**: Approaches vs Pros/Cons/When to use\n7. **Troubleshooting**: Common issues + cause + solution + prevention\n8. **Conclusion**: Summary + CTA + Next steps\n9. **Resources**: Docs, tools, community links\n\nStyle: Conversational, clear, confident, encouraging\nCode: Working, complete, commented, tested\nSEO: Keywords in title, H1, H2, first para, natural throughout",
+    "category": "Lập trình",
+    "tags": [
+      "technical-writing",
+      "blogging",
+      "seo",
+      "content-creation",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "dev-vi-10",
+    "title": "Tạo Presentation Outline (Tech Talk/Conference)",
+    "content": "Tạo presentation outline cho tech talk:\n\n**Topic**: {{presentation_topic}}\n**Audience**: {{audience_level}} (Beginner/Intermediate/Expert/Mixed)\n**Duration**: {{duration_minutes}} phút\n**Goal**: {{primary_objective}}\n\nStructure:\n1. **Audience Analysis**: Technical level, roles, prior knowledge, pain points\n2. **Goals**: Primary + Secondary objectives + Success metrics\n3. **Opening (5-10%)**: Title, Hook (stat/story/problem), Agenda\n4. **Body Sections** (70-80%):\n   - Section 1: Foundation (concept + visual + example)\n   - Section 2: Deep dive (details + code/demo)\n   - Section 3: Application (step-by-step + real case study)\n   - Transition slides between sections\n5. **Closing (10-15%)**: Summary + CTA + Q&A prep + Resources\n6. **Speaker Notes**: Detailed script cho mỗi slide\n7. **Visual Guidelines**: Diagram types, code formatting, 6x6 rule\n8. **Rehearsal Checklist**: Timing, demos, backup plans",
+    "category": "Lập trình",
+    "tags": [
+      "presentation",
+      "public-speaking",
+      "tech-talk",
+      "conference",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "marketing-vi-1",
+    "title": "Content Strategy 30 Ngày (Full Funnel)",
+    "content": "Tạo content strategy 30 ngày cho:\n\n**Brand/Product**: {{brand_name}}\n**Target Audience**: {{target_audience}}\n**Goals**: {{goals}} (awareness/leads/sales/retention)\n**Platforms**: {{platforms}} (Facebook/LinkedIn/TikTok/YouTube/Website)\n\nDeliverables:\n1. **Content Pillars**: 3-5 chủ đề cốt lõi aligned với brand\n2. **Content Calendar**: 30 ngày × platform = bài post cụ thể\n3. **Format Mix**: % Educational, % Entertainment, % Promotional, % Social Proof\n4. **Funnel Mapping**: TOFU/MOFU/BOFU content per platform\n5. **Hook Library**: 20+ hooks per platform type\n6. **CTA Strategy**: Platform-specific CTAs per funnel stage\n7. **Repurposing Plan**: 1 long-form → 5+ short-form assets\n8. **KPIs**: Metrics per platform per funnel stage\n9. **Content Brief Templates**: Cho writer/designer/video editor\n10. **Crisis/Trend Response**: Quick-turn templates",
+    "category": "Content Marketing",
+    "tags": [
+      "content-strategy",
+      "content-calendar",
+      "funnel",
+      "social-media",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "marketing-vi-2",
+    "title": "Viết Sales Copy Chuyển đổi cao (High-Converting)",
+    "content": "Viết sales copy cho:\n\n**Product/Service**: {{product}}\n**Target Customer**: {{customer_persona}}\n**Pain Points**: {{pain_points}}\n**Unique Mechanism**: {{unique_mechanism}}\n**Offer**: {{offer_details}}\n**Format**: {{format}} (landing page/email sequence/VSL script/ads)\n\nFramework: PAS / AIDA / PASTOR / 4U's tùy format\n\nYêu cầu:\n- Headline: Hook mạnh, benefit-driven, specific\n- Opening: Agitate pain point, build empathy\n- Solution: Introduce mechanism (không phải features)\n- Proof: Social proof, data, case studies, guarantees\n- Offer: Stack value, urgency/scarcity thực tế\n- CTA: Clear, low-friction, single action\n- FAQ/Objections: Handle top 5-7 objections\n\nTone: {{tone}} (professional/friendly/authoritative/conversational)",
+    "category": "Content Marketing",
+    "tags": [
+      "copywriting",
+      "sales-copy",
+      "conversion",
+      "landing-page",
+      "email-marketing",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "marketing-vi-3",
+    "title": "SEO Content Brief & Outline (Topical Authority)",
+    "content": "Tạo SEO content brief cho keyword:\n\n**Primary Keyword**: {{primary_keyword}}\n**Target URL**: {{target_url}}\n**Competitors**: {{competitor_urls}}\n**Search Intent**: {{intent}} (informational/commercial/transactional/navigational)\n\nDeliverables:\n1. **Keyword Cluster**: Primary, secondary, LSI, NLP entities\n2. **SERP Analysis**: Top 10 - content type, word count, structure, gaps\n3. **Content Outline**: H1-H4 structure với word count per section\n4. **People Also Ask**: 10+ questions → FAQ section\n5. **Content Gaps**: What competitors miss → your competitive advantage\n6. **Internal Linking**: 5-10 relevant internal links với anchor text\n7. **External Links**: 3 authoritative sources (non-competing)\n8. **Content Specs**: Tone, format, images, tables, schema markup\n9. **E-E-A-T Signals**: Author bio, credentials, sources, freshness\n10. **Optimization Checklist**: On-page, technical, UX",
+    "category": "Content Marketing",
+    "tags": [
+      "seo",
+      "content-brief",
+      "keyword-research",
+      "topical-authority",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "marketing-vi-4",
+    "title": "Email Marketing Sequence (Nurture → Convert)",
+    "content": "Thiết kế email sequence cho:\n\n**Goal**: {{sequence_goal}} (welcome/nurture/sales/re-engagement/onboarding)\n**Audience Segment**: {{segment}}\n**Trigger**: {{trigger_event}}\n**Product/CTA**: {{core_offer}}\n\nSequence Structure (5-7 emails):\n\n**Email 1 - Deliver Value**: Immediate value, set expectations, open loop\n**Email 2 - Agitate Problem**: Story/case study, pain point deepening\n**Email 3 - Introduce Solution**: Mechanism, not features\n**Email 4 - Social Proof**: Case study/testimonial/data\n**Email 5 - Handle Objections**: FAQ style, risk reversal\n**Email 6 - Urgency/Scarcity**: Real deadline, bonus stacking\n**Email 7 - Last Call**: Final push, clear CTA\n\nMỗi email:\n- Subject lines (3 options, A/B test ready)\n- Preview text\n- Body copy (HTML + plain text)\n- CTA button text + link\n- Personalization tokens\n- Segmentation rules\n\nBonus: Subject line tester, send time optimization, deliverability tips",
+    "category": "Content Marketing",
+    "tags": [
+      "email-marketing",
+      "automation",
+      "nurture-sequence",
+      "conversion",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Google Workspace"
+    ]
+  },
+  {
+    "id": "marketing-vi-5",
+    "title": "Social Media Content Batch (1 Platform, 1 Month)",
+    "content": "Tạo 30 ngày content cho 1 platform:\n\n**Platform**: {{platform}} (Facebook/LinkedIn/Instagram/TikTok/X/Threads)\n**Brand Voice**: {{brand_voice}}\n**Content Pillars**: {{pillars}} (3-5 topics)\n**Goals**: {{goals}}\n\nOutput per day:\n- **Post Type**: Educational/Inspirational/Promotional/Engagement/UGC\n- **Format**: Single image/Carousel/Reel/Story/Text/Link\n- **Headline/Hook**: Platform-optimized\n- **Caption**: Full copy với hashtags, tags, CTA\n- **Visual Brief**: Cho designer (composition, text overlay, branding)\n- **Posting Time**: Optimal cho audience\n- **Engagement Bait**: Question/poll/challenge\n- **Repurpose Note**: Có thể cross-post đâu\n\nBonus:\n- Content batching workflow (Notion/Airtable template)\n- Approval checklist\n- Analytics tracking template\n- Trend-jacking rapid response template",
+    "category": "Content Marketing",
+    "tags": [
+      "social-media",
+      "content-batching",
+      "content-calendar",
+      "instagram",
+      "linkedin",
+      "tiktok",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "marketing-vi-6",
+    "title": "LinkedIn Personal Branding Strategy (Founder/Expert)",
+    "content": "Xây dựng personal brand trên LinkedIn cho:\n\n**Role**: {{role}} (Founder/CTO/Consultant/Expert)\n**Industry**: {{industry}}\n**Target Audience**: {{target_audience}}\n**Differentiation**: {{unique_angle}}\n\nDeliverables:\n1. **Profile Optimization**: Headline (120 chars), About (2000 chars), Featured, Skills\n2. **Content Pillars**: 4 pillars (Expertise, Journey, Opinions, Behind-the-scenes)\n3. **Posting Cadence**: 3-5x/tuần, best times\n4. **Content Formats**: Text posts, Articles, Carousels, Videos, Polls, Newsletters\n5. **Hook Templates**: 20 proven hooks cho thought leadership\n6. **Engagement Strategy**: Comment strategy, DM outreach, connection requests\n7. **Content Repurposing**: Long-form → Short-form → Newsletter → Twitter thread\n8. **Lead Gen Funnel**: Profile → Content → DM → Call → Client\n9. **Monthly Themes**: Strategic themes aligned với business goals\n10. **Metrics Dashboard**: SSI, impressions, engagement rate, inbound leads",
+    "category": "Content Marketing",
+    "tags": [
+      "personal-branding",
+      "linkedin",
+      "thought-leadership",
+      "b2b-marketing",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "marketing-vi-7",
+    "title": "Video Script Framework (Short-form: Reels/TikTok/Shorts)",
+    "content": "Viết script short-form video (15-60s):\n\n**Topic**: {{video_topic}}\n**Format**: {{format}} (Reels/TikTok/Shorts)\n**Goal**: {{goal}} (views/engagement/followers/sales)\n**Style**: {{style}} (educational/entertaining/storytelling/demo)\n\nStructure:\n- **Hook (0-3s)**: Visual + audio sync, pattern interrupt, promise\n- **Retention Beats**: Mỗi 3-5s một beat mới (visual change, info reveal, curiosity)\n- **Value Delivery**: Core content - actionable, specific, demo/show don't tell\n- **CTA (Last 3s)**: Single action, verbal + text overlay\n- **Caption**: SEO keywords, hashtags, engagement question\n\nVariations:\n- **Viral Hook Bank**: 10 hooks cho same topic\n- **Batch Scripts**: 5 videos cùng theme, film 1 lần\n- **Trend Adaptation**: Current trending audio/format → your niche\n- **Series Framework**: Episodic content (Part 1, 2, 3...)\n\nProduction Notes: Lighting, angles, text safe zones, captions, music licensing",
+    "category": "Content Marketing",
+    "tags": [
+      "video-script",
+      "short-form",
+      "reels",
+      "tiktok",
+      "shorts",
+      "content-creation",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "marketing-vi-8",
+    "title": "Lead Magnet Creation (High-Value PDF/Tool/Template)",
+    "content": "Thiết kế lead magnet cho:\n\n**Target Audience**: {{audience}}\n**Pain Point**: {{pain_point}}\n**Your Expertise**: {{expertise_area}}\n**Format**: {{format}} (PDF checklist/Template/Calculator/Mini-course/Tool)\n\nDeliverables:\n1. **Title**: Benefit-driven, specific outcome\n2. **Promise**: \"Get [result] in [timeframe] without [pain]\"\n3. **Structure**: Step-by-step framework\n4. **Content Outline**: Sections với actionable content\n5. **Visual Design Specs**: Branding, layouts, charts, checklists\n6. **Landing Page Copy**: Headline, bullets, social proof, form\n7. **Thank You Page**: Delivery + next step + share incentive\n8. **Nurture Sequence**: 3 emails post-download\n9. **Promotion Plan**: Organic + paid distribution\n10. **Conversion Tracking**: UTM, events, dashboard",
+    "category": "Content Marketing",
+    "tags": [
+      "lead-magnet",
+      "lead-generation",
+      "content-upgrade",
+      "funnel",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "marketing-vi-9",
+    "title": "Competitive Content Audit & Gap Analysis",
+    "content": "Audit content của competitors:\n\n**Your Brand**: {{your_brand}}\n**Top 5 Competitors**: {{competitor_list}}\n**Platforms**: {{platforms}}\n**Timeframe**: {{timeframe}} (30/90/365 days)\n\nAnalysis:\n1. **Content Volume & Frequency**: Posts/platform/week\n2. **Top Performing Content**: Top 10% by engagement/reach\n3. **Content Themes**: Topic clusters, gaps\n4. **Format Performance**: Video vs Image vs Carousel vs Text\n5. **Engagement Patterns**: Best times, days, CTAs\n6. **Audience Overlap**: Follower demographics\n7. **Content Gaps**: Topics they miss, formats they ignore\n8. **Keyword Gaps**: SEO keywords they rank, you don't\n9. **Backlink Gap**: Sites linking to them, not you\n10. **Strategic Recommendations**: 5 quick wins + 3 big bets",
+    "category": "Content Marketing",
+    "tags": [
+      "competitive-analysis",
+      "content-audit",
+      "gap-analysis",
+      "strategy",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "marketing-vi-10",
+    "title": "Content Repurposing System (1 → 15 Assets)",
+    "content": "Tạo hệ thống repurposing từ 1 long-form content:\n\n**Source Content**: {{source_url_or_topic}}\n**Source Type**: {{type}} (blog/video/podcast/webinar/case-study)\n**Target Platforms**: {{platforms}}\n\nRepurposing Map:\n\n**From 1 Blog Post (2000 words) →**\n- 1 LinkedIn Article (native)\n- 5 LinkedIn Text Posts (key points)\n- 3 Carousels (frameworks/lists/data)\n- 1 Twitter/X Thread (10-15 tweets)\n- 3 Short-form Videos (Reels/TikTok/Shorts)\n- 1 Newsletter Issue\n- 1 Podcast Episode Outline\n- 1 Lead Magnet Checklist\n- 1 Infographic\n- 5 Quote Graphics\n- 1 FAQ Schema Page\n\n**Workflow**:\n- Extraction template (key points, quotes, data, frameworks)\n- Adaptation rules per platform\n- Design templates (Canva/Figma)\n- Scheduling calendar\n- Attribution & cross-linking strategy\n- Performance tracking per asset",
+    "category": "Content Marketing",
+    "tags": [
+      "content-repurposing",
+      "workflow",
+      "content-operations",
+      "scaling",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "work-vi-1",
+    "title": "Viết Email Chuyên nghiệp Tiếng Việt (Mọi tình huống)",
+    "content": "Viết email chuyên nghiệp cho tình huống:\n\n**Loại Email**: {{email_type}} (meeting-request/follow-up/update/feedback/request/decline/apology/thank-you/introduction)\n**Người nhận**: {{recipient_role}} (client/boss/colleague/partner/candidate)\n**Ngữ cảnh**: {{context}}\n**Mục tiêu**: {{objective}}\n**Deadline** (nếu có): {{deadline}}\n\nTemplate bao gồm:\n- Subject lines (3 options: direct/benefit-driven/curiosity)\n- Greeting phù hợp mức độ formal\n- Opening line: Purpose/Context rõ ràng\n- Body: Details với bullet points\n- Action items: Cụ thể, ai làm gì, deadline khi nào\n- Closing: CTA rõ ràng, sign-off phù hợp\n- Signature: Full name, title, company, contact\n\nTone options: Formal/Professional/Friendly/Casual\nBest practices checklist included",
+    "category": "Công việc",
+    "tags": [
+      "email",
+      "professional-writing",
+      "business-communication",
+      "vietnamese",
+      "templates"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "Gemini",
+      "Google Workspace",
+      "ChatGPT"
+    ]
+  },
+  {
+    "id": "work-vi-2",
+    "title": "Tóm tắt Meeting Notes & Action Items (Auto)",
+    "content": "Chuyển transcript/thô meeting notes thành summary có cấu trúc:\n\n**Meeting Transcript/Notes**:\n```\n{{meeting_content}}\n```\n\n**Meeting Info**:\n- Title: {{meeting_title}}\n- Date: {{date}}\n- Attendees: {{attendees}}\n- Type: {{meeting_type}} (standup/planning/retro/1on1/client-call/board)\n\nOutput Format:\n1. **Tóm tắt Executive** (3-5 bullet points)\n2. **Quyết định chính** (Decisions made)\n3. **Action Items** (Table: Task | Owner | Deadline | Priority | Status)\n4. **Key Discussion Points** (Thematic grouping)\n5. **Risks/Blockers** (Flagged items)\n6. **Follow-up Meeting** (If needed: agenda, timing)\n7. **Distribution List** (Who gets what)\n\nBonus: Convert to Notion/Linear/Jira/GitHub Issues format",
+    "category": "Công việc",
+    "tags": [
+      "meeting-notes",
+      "action-items",
+      "productivity",
+      "google-workspace",
+      "summarization",
+      "vietnamese"
+    ],
+    "platform": "Google Workspace",
+    "platforms": [
+      "Google Workspace",
+      "Gemini",
+      "ChatGPT"
+    ]
+  },
+  {
+    "id": "work-vi-3",
+    "title": "Kế hoạch Tuần/Nhật ký Hiệu suất (Weekly Planning)",
+    "content": "Tạo weekly plan tối ưu hóa năng suất:\n\n**Current Situation**:\n- Work hours: {{work_hours}}\n- Must-do tasks: {{must_do_list}}\n- Energy peaks: {{energy_peaks}} (sáng/trưa/chiều/tối)\n- Constraints: {{constraints}} (meetings, commitments, appointments)\n\n**Goals tuần này**:\n1. {{goal_1}}\n2. {{goal_2}}\n3. {{goal_3}}\n\nOutput:\n1. **Time-blocked Schedule**: Mỗi ngày, từng khung giờ\n2. **Task Batching**: Nhóm task cùng loại (deep work/admin/meetings/creative)\n3. **Break Schedule**: Pomodoro/Ultradian breaks với activities cụ thể\n4. **Buffer Time**: 20% cho unexpected items\n5. **Evening Wind-down**: Routine 30-60 phút\n6. **Daily Themes**: (vd: Mon-Deep Work, Tue-Meetings, Wed-Admin...)\n7. **Weekly Review Template**: Friday reflection questions\n8. **Energy Management**: Align task difficulty với energy levels",
+    "category": "Công việc",
+    "tags": [
+      "productivity",
+      "time-management",
+      "weekly-planning",
+      "time-blocking",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Google Workspace"
+    ]
+  },
+  {
+    "id": "work-vi-4",
+    "title": "Viết Báo cáo/KPI/OKR Review Chuyên nghiệp",
+    "content": "Viết báo cáo hiệu suất/performance review:\n\n**Period**: {{period}} (tuần/tháng/quý/năm)\n**Role**: {{role}}\n**KPIs/OKRs**: {{kpi_list}}\n**Achievements**: {{achievements_list}}\n**Challenges**: {{challenges_list}}\n**Next Period Goals**: {{next_goals}}\n\nStructure:\n1. **Executive Summary**: 3-5 highlights quan trọng nhất\n2. **KPI/OKR Scorecard**: Table (Metric | Target | Actual | % | Status | Variance Reason)\n3. **Key Achievements**: STAR format (Situation, Task, Action, Result)\n4. **Deep Dives**: 2-3 projects quan trọng - impact, learnings, metrics\n5. **Challenges & Solutions**: What went wrong, how fixed, prevention\n6. **Skill Development**: Courses, certifications, mentoring, stretch assignments\n7. **Feedback for Manager/Team**: Constructive, specific\n8. **Next Period OKRs**: Draft với rationale\n9. **Resource Needs**: Budget, headcount, tools, training\n\nTone: Data-driven, honest, forward-looking, professional",
+    "category": "Công việc",
+    "tags": [
+      "performance-review",
+      "okr",
+      "kpi",
+      "reporting",
+      "career",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Google Workspace"
+    ]
+  },
+  {
+    "id": "work-vi-5",
+    "title": "Chuẩn bị Phỏng vấn & Negotiation (Candidate Side)",
+    "content": "Chuẩn bị toàn diện cho phỏng vấn việc:\n\n**Role Applying**: {{target_role}}\n**Company**: {{company_name}}\n**Interview Stage**: {{stage}} (screening/technical/behavioral/final/negotiation)\n**Your Background**: {{your_experience_summary}}\n\nDeliverables:\n1. **Company Research**: Business model, competitors, recent news, culture, tech stack\n2. **Role Deep Dive**: JD analysis, implicit requirements, team structure\n3. **STAR Stories**: 8-10 stories mapped to common competencies\n4. **Technical Prep**: Key concepts, system design, coding patterns for role\n5. **Questions to Ask**: 10 strategic questions (team, tech, culture, growth, challenges)\n6. **Behavioral Answers**: STAR format cho top 20 behavioral questions\n7. **Salary Research**: Market data, total comp breakdown, negotiation script\n8. **Negotiation Framework**: BATPA (BATNA, Anchor, Trade-offs, Package, Agreement)\n9. **Follow-up Templates**: Thank you, check-in, counter-offer, acceptance/decline\n10. **Mindset & Logistics**: Pre-interview routine, tech setup, backup plans",
+    "category": "Công việc",
+    "tags": [
+      "interview-prep",
+      "job-search",
+      "negotiation",
+      "salary",
+      "career",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "work-vi-6",
+    "title": "Quản lý Dự án Agile (Sprint Planning/Retro/Review)",
+    "content": "Hỗ trợ Agile ceremonies cho Scrum Master/PM:\n\n**Ceremony**: {{ceremony}} (sprint-planning/daily-standup/sprint-review/retrospective/backlog-refinement)\n**Team Context**: {{team_info}} (size, velocity, tech stack, current sprint goal)\n**Sprint Data**: {{sprint_data}} (completed/incomplete, bugs, carryover)\n\n**Sprint Planning**:\n- Capacity calculation\n- Story selection & sizing (Planning Poker guide)\n- Sprint goal formulation (SMART)\n- Task breakdown & ownership\n- Risk identification\n\n**Daily Standup**:\n- 3-question format + blockers + focus\n- Parking lot untuk deep discussions\n\n**Sprint Review**:\n- Demo script (features + value delivered)\n- Stakeholder feedback capture\n- Metrics: velocity, burndown, quality\n\n**Retrospective**:\n- Format: Start/Stop/Continue, 4Ls, Sailboat, Mad/Sad/Glad\n- Action items: Specific, owned, timeboxed\n- Follow-up tracking\n\n**Backlog Refinement**:\n- DEEP criteria (Detailed, Estimated, Emergent, Prioritized)\n- Definition of Ready check\n- Dependency mapping",
+    "category": "Công việc",
+    "tags": [
+      "agile",
+      "scrum",
+      "sprint-planning",
+      "retrospective",
+      "project-management",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Google Workspace"
+    ]
+  },
+  {
+    "id": "work-vi-7",
+    "title": "Tạo SOP/Checklist/Quy trình Vận hành (Operations)",
+    "content": "Viết Standard Operating Procedure (SOP) cho quy trình:\n\n**Process Name**: {{process_name}}\n**Department**: {{department}}\n**Frequency**: {{frequency}} (daily/weekly/monthly/on-demand)\n**Owner**: {{process_owner}}\n**Current Pain Points**: {{pain_points}}\n\nSOP Structure:\n1. **Purpose & Scope**: What, why, who, when\n2. **Roles & Responsibilities**: RACI matrix\n3. **Prerequisites**: Tools, access, inputs, dependencies\n4. **Step-by-Step Procedure**: Numbered steps, screenshots placeholders, decision points\n5. **Quality Checks**: Validation criteria per step\n6. **Error Handling**: Common errors, troubleshooting, escalation\n7. **Templates/Forms**: Linked templates, checklists\n8. **Metrics/KPIs**: Success measures, SLAs\n9. **Version Control**: Change log, review cycle\n10. **Training Plan**: Onboarding, competency check\n\nOutput: Markdown format, ready for Notion/Confluence/GitBook",
+    "category": "Công việc",
+    "tags": [
+      "sop",
+      "operations",
+      "process-documentation",
+      "checklist",
+      "quality",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Google Workspace",
+      "Claude"
+    ]
+  },
+  {
+    "id": "work-vi-8",
+    "title": "Phân tích Dữ liệu Google Sheets/Excel (Gemini + Apps Script)",
+    "content": "Phân tích dataset trong Google Sheets/Excel:\n\n**Data Description**: {{data_description}}\n**Columns**: {{column_names}}\n**Rows**: {{row_count}}\n**Business Questions**: {{questions_list}}\n**Output Format**: {{output_format}} (summary/chart/pivot/report/dashboard)\n\nAnalysis Steps:\n1. **Data Quality Check**: Missing values, duplicates, outliers, types\n2. **Descriptive Stats**: Mean, median, mode, std, quartiles per numeric column\n3. **Segmentation**: Group by categorical columns, compare metrics\n4. **Trends**: Time-series analysis (nếu có date column)\n5. **Correlations**: Pearson/Spearman giữa numeric variables\n6. **Visualizations**: Chart recommendations với config\n7. **Insights**: 5-7 key findings với business implications\n8. **Recommendations**: Actionable next steps\n9. **Apps Script** (optional): Automation cho recurring analysis\n10. **Dashboard Layout**: Sheet design cho stakeholder view",
+    "category": "Công việc",
+    "tags": [
+      "data-analysis",
+      "google-sheets",
+      "excel",
+      "apps-script",
+      "business-intelligence",
+      "vietnamese"
+    ],
+    "platform": "Google Workspace",
+    "platforms": [
+      "Google Workspace",
+      "Gemini",
+      "ChatGPT"
+    ]
+  },
+  {
+    "id": "work-vi-9",
+    "title": "Viết Job Description (JD) Hấp dẫn & Inclusive",
+    "content": "Viết Job Description cho vị trí:\n\n**Role Title**: {{role_title}}\n**Department**: {{department}}\n**Level**: {{level}} (Junior/Mid/Senior/Lead/Principal/Manager)\n**Employment Type**: {{type}} (Full-time/Contract/Part-time/Intern)\n**Location**: {{location}} (On-site/Hybrid/Remote - City/Country)\n**Salary Range**: {{salary_range}} (optional but recommended)\n\nJD Sections:\n1. **Hook Opening**: 2-3 câu về mission/impact/team\n2. **Role Summary**: 1 paragraph - what you'll do, why it matters\n3. **Key Responsibilities**: 5-7 bullet points, outcome-oriented\n4. **Requirements**: Must-have vs Nice-to-have (separate clearly)\n5. **Tech Stack/Tools**: Specific technologies\n6. **What We Offer**: Compensation, benefits, growth, culture, perks\n7. **Our Hiring Process**: Transparent steps, timeline\n8. **DEI Statement**: Genuine, specific commitments\n9. **Apply CTA**: Link, what to include (portfolio/cover letter/github)\n\nInclusive Language Check: Gender-neutral, no jargon barriers, flexible requirements",
+    "category": "Công việc",
+    "tags": [
+      "hiring",
+      "job-description",
+      "recruiting",
+      "talent-acquisition",
+      "dei",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "work-vi-10",
+    "title": "Thiết kế Onboarding Plan 30-60-90 Ngày (New Hire)",
+    "content": "Tạo onboarding plan cho new hire:\n\n**Role**: {{new_hire_role}}\n**Team**: {{team_context}}\n**Manager**: {{manager_name}}\n**Buddy**: {{buddy_name}}\n\n**Phase 1 - Days 1-30 (Learn & Orient)**:\n- Week 1: Admin, tools, security, team intros, buddy sessions\n- Week 2: Product deep dive, codebase/product tour, first small task\n- Week 3: Shadow key processes, meet stakeholders, first commit/delivery\n- Week 4: First meaningful contribution, 30-day check-in\n\n**Phase 2 - Days 31-60 (Contribute & Grow)**:\n- Own a small project end-to-end\n- Code review participation\n- Cross-team collaboration\n- Technical deep dives\n- 60-day review\n\n**Phase 3 - Days 61-90 (Autonomy & Impact)**:\n- Lead a feature/initiative\n- Mentor next new hire\n- Process improvement proposal\n- 90-day performance review\n- Career development conversation\n\nDeliverables per phase: Checklist, milestones, resources, meetings, success criteria",
+    "category": "Công việc",
+    "tags": [
+      "onboarding",
+      "new-hire",
+      "employee-experience",
+      "management",
+      "hr",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Google Workspace",
+      "Claude"
+    ]
+  },
+  {
+    "id": "data-vi-1",
+    "title": "Phân tích Dữ liệu Exploratory (EDA) Chuẩn Data Scientist",
+    "content": "Thực hiện EDA toàn diện cho dataset:\n\n**Data Source**: {{data_source}} (CSV/Parquet/SQL/Google Sheets/API)\n**Target Variable**: {{target_variable}} (nếu supervised)\n**Business Context**: {{business_context}}\n\nEDA Checklist:\n1. **Data Overview**: Shape, dtypes, memory usage\n2. **Missing Data**: Patterns, % missing per column, visualization\n3. **Duplicates**: Row-level, subset-level\n4. **Univariate Analysis**: \n   - Numeric: Hist, boxplot, skew, kurtosis, outliers (IQR/Z-score)\n   - Categorical: Bar charts, frequency tables, cardinality\n5. **Bivariate/Multivariate**:\n   - Correlation matrix (Pearson/Spearman)\n   - Pair plots (sampled)\n   - Target vs features (boxplots, violin plots, stacked bars)\n6. **Feature Engineering Ideas**: Transformations, interactions, encoding\n7. **Data Quality Report**: Issues found, recommended fixes\n8. **Baseline Modeling Prep**: Train/test split strategy, leakage check\n\nOutput: Jupyter Notebook cells + Markdown insights + Visualization code (Plotly/Seaborn/Matplotlib)",
+    "category": "Phân tích dữ liệu",
+    "tags": [
+      "eda",
+      "data-science",
+      "exploratory-analysis",
+      "python",
+      "pandas",
+      "visualization",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "data-vi-2",
+    "title": "SQL Query Optimization & Data Modeling",
+    "content": "Tối ưu hóa SQL query và thiết kế data model:\n\n**Current Query**:\n```sql\n{{current_query}}\n```\n\n**Schema**:\n```sql\n{{table_schemas}}\n```\n\n**Execution Plan** (nếu có):\n```\n{{explain_plan}}\n```\n\n**Data Volume**: {{row_counts}}\n**Workload**: {{query_frequency}}\n\nDeliverables:\n1. **Query Analysis**: Bottlenecks (seq scan, nested loops, sorts, hash joins)\n2. **Optimized Query**: Rewritten với CTEs, window functions, proper joins\n3. **Index Strategy**: Composite indexes, partial indexes, covering indexes\n4. **Partitioning**: Range/list/hash partitioning recommendations\n5. **Materialized Views**: Pre-aggregations cho dashboard queries\n6. **Data Model Improvements**: Normalization/denormalization trade-offs\n7. **Schema Changes**: DDL statements, migration strategy\n8. **Benchmarking**: Before/after comparison methodology\n9. **Monitoring**: pg_stat_statements, slow query alerts\n10. **Documentation**: Data dictionary, ER diagram (Mermaid)",
+    "category": "Phân tích dữ liệu",
+    "tags": [
+      "sql",
+      "query-optimization",
+      "data-modeling",
+      "postgresql",
+      "indexing",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "data-vi-3",
+    "title": "Thiết kế Dashboard & Data Visualization Best Practices",
+    "content": "Thiết kế dashboard cho stakeholder:\n\n**Audience**: {{audience}} (executives/managers/analysts/operators)\n**Key Questions**: {{business_questions}}\n**Data Sources**: {{data_sources}}\n**Tool**: {{tool}} (Looker/Tableau/Power BI/Metabase/Superset/GSheets)\n\nDesign Framework:\n1. **Dashboard Type**: Strategic/Operational/Analytical/Tactical\n2. **Information Hierarchy**: KPIs → Trends → Details → Drill-down\n3. **Layout**: Z-pattern/F-pattern, 5-second rule, above-fold KPIs\n4. **Chart Selection**: Match chart to data relationship (comparison/composition/distribution/relationship)\n5. **Color Theory**: Semantic colors, accessibility (WCAG AA), colorblind-safe palettes\n6. **Interactivity**: Filters, parameters, drill-through, tooltips\n7. **Performance**: Extract vs live, aggregation, caching\n8. **Governance**: Data freshness, definitions, ownership, certifications\n9. **Mobile/Responsive**: Breakpoint layouts\n10. **Documentation**: Data dictionary, calculation logic, change log",
+    "category": "Phân tích dữ liệu",
+    "tags": [
+      "dashboard",
+      "data-visualization",
+      "bi",
+      "tableau",
+      "powerbi",
+      "looker",
+      "design",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "data-vi-4",
+    "title": "A/B Test Design & Statistical Analysis",
+    "content": "Thiết kế và phân tích A/B test:\n\n**Hypothesis**: {{hypothesis}}\n**Metric**: {{primary_metric}} (conversion/revenue/retention/engagement)\n**Baseline**: {{baseline_value}}\n**MDE**: {{minimum_detectable_effect}} (%)\n**Traffic**: {{daily_traffic}}\n**Duration Limit**: {{max_weeks}} weeks\n\nDeliverables:\n1. **Sample Size Calculation**: Power analysis (α=0.05, β=0.2), formula + result\n2. **Test Design**: Randomization unit, stratification, guardrail metrics\n3. **Statistical Test**: t-test/z-test/chi-square/sequential testing\n4. **Analysis Plan**: Intention-to-treat vs per-protocol, segmentation\n5. **Results Template**: Lift, confidence interval, p-value, statistical power\n6. **Decision Framework**: Ship/Iterate/Kill criteria\n7. **Common Pitfalls**: Peeking, multiple comparisons, novelty effects, network effects\n8. **Report Template**: Executive summary + technical appendix\n9. **Follow-up**: Long-term monitoring, holdout validation\n10. **Python/R Code**: Power calculation, analysis, visualization",
+    "category": "Phân tích dữ liệu",
+    "tags": [
+      "ab-testing",
+      "experimentation",
+      "statistics",
+      "hypothesis-testing",
+      "data-science",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "data-vi-5",
+    "title": "Customer Cohort Analysis & Retention Modeling",
+    "content": "Phân tích cohort và retention cho business:\n\n**Business Type**: {{business_type}} (SaaS/E-commerce/Marketplace/App/Subscription)\n**Data Available**: {{data_columns}} (user_id, signup_date, event_date, event_type, revenue, plan...)\n**Cohort Definition**: {{cohort_def}} (monthly/weekly/by-channel/by-plan)\n\nAnalysis:\n1. **Retention Curves**: Heatmap (cohort × period), line charts\n2. **Retention Metrics**: Day 1/7/30, Month 1/3/6/12, LTV\n3. **Churn Analysis**: Churn rate by cohort, survival curves (Kaplan-Meier)\n4. **Segmentation**: By channel, plan, geography, behavior\n5. **Predictive Features**: RFM, engagement signals, support tickets\n6. **Churn Prediction**: Baseline model (logistic regression/XGBoost)\n7. **Revenue Cohorts**: LTV/CAC by cohort, payback period\n8. **Actionable Insights**: Risk segments, intervention opportunities\n9. **Dashboard Design**: Cohort tracker cho ops team\n10. **SQL/Python Code**: Reproducible analysis pipeline",
+    "category": "Phân tích dữ liệu",
+    "tags": [
+      "cohort-analysis",
+      "retention",
+      "churn",
+      "ltv",
+      "customer-analytics",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "data-vi-6",
+    "title": "Data Pipeline Design (ETL/ELT) - Airflow/dbt/SQL",
+    "content": "Thiết kế data pipeline production-ready:\n\n**Source Systems**: {{sources}} (PostgreSQL/MySQL/MongoDB/API/S3/FTP)\n**Destination**: {{destination}} (Snowflake/BigQuery/Redshift/PostgreSQL)\n**Volume**: {{daily_volume}} rows, {{peak_throughput}}\n**Latency Requirement**: {{latency}} (batch/hourly/near-real-time/streaming)\n\nPipeline Design:\n1. **Architecture**: Medallion (Bronze/Silver/Gold) or Lambda/Kappa\n2. **Extraction**: CDC, full/incremental, API pagination, rate limits\n3. **Loading**: COPY/INSERT/upsert, partitioning, clustering\n4. **Transformation (dbt)**: Staging → Intermediate → Marts, tests, docs\n5. **Orchestration (Airflow)**: DAG structure, task groups, sensors, retries\n6. **Data Quality**: Great Expectations/dbt tests, SLIs, alerting\n7. **Error Handling**: Dead letter queues, reprocessing, idempotency\n8. **Monitoring**: Dagster/Airflow UI, data freshness, volume anomalies\n9. **CI/CD**: dbt compile/test, DAG validation, deployment\n10. **Cost Optimization**: Partition pruning, clustering, materialization strategy\n11. **Documentation**: Data contracts, lineage, runbooks",
+    "category": "Phân tích dữ liệu",
+    "tags": [
+      "data-engineering",
+      "etl",
+      "elt",
+      "airflow",
+      "dbt",
+      "data-pipeline",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "translate-vi-1",
+    "title": "Dịch & Localize Nội dung Chuyên ngành (Tech/Marketing/Legal)",
+    "content": "Dịch và localize nội dung từ {{source_lang}} sang tiếng Việt:\n\n**Source Text**:\n```\n{{source_text}}\n```\n\n**Domain**: {{domain}} (technical/marketing/legal/medical/finance/ui-ux/saas)\n**Target Audience**: {{audience}} (developers/marketers/general-users/executives)\n**Tone**: {{tone}} (formal/professional/friendly/technical/conversational)\n\nLocalization Guidelines:\n1. **Terminology Consistency**: Glossary cho key terms (giữ nguyên hoặc dịch có context)\n2. **Cultural Adaptation**: Units, date formats, currency, examples, idioms\n3. **UI/UX Constraints**: Character limits, button labels, error messages\n4. **Technical Accuracy**: Code comments, API docs, variable names - giữ nguyên\n5. **Marketing Transcreation**: Headlines, CTAs, slogans - adapt không dịch đen\n6. **Legal Compliance**: Terms, privacy, disclaimers - precise terminology\n\nOutput:\n- **Bản dịch chính**: Natural, fluent Vietnamese\n- **Glossary**: Key terms bilingual\n- **Notes**: Decisions on ambiguous terms, alternatives\n- **QA Checklist**: Placeholder check, formatting, encoding",
+    "category": "Dịch thuật",
+    "tags": [
+      "translation",
+      "localization",
+      "l10n",
+      "transcreation",
+      "technical-writing",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "translate-vi-2",
+    "title": "Đa ngôn ngữ Content (Multilingual Content Adaptation)",
+    "content": "Adapt nội dung tiếng Việt sang {{target_langs}} (English/Japanese/Korean/Chinese/Thai/Indonesian...):\n\n**Source Content**: {{vietnamese_content}}\n**Content Type**: {{content_type}} (blog/landing-page/email/social-post/video-script/app-strings)\n**Markets**: {{target_markets}}\n\nAdaptation Strategy:\n1. **Core Message Extraction**: Key value props, proofs, CTAs\n2. **Cultural Localization per Market**:\n   - Values, humor, taboos, symbols, colors\n   - Local competitors, references, holidays\n   - Platform preferences (Line vs WhatsApp vs Zalo vs Kakao)\n3. **SEO Keywords per Language**: Local keyword research\n4. **Tone Calibration**: Formality levels per culture\n5. **Format Adaptation**: Character limits, reading direction, emoji usage\n6. **Quality Assurance**: Native review checklist, back-translation\n\nOutput: Multilingual content package với brief cho localizer",
+    "category": "Dịch thuật",
+    "tags": [
+      "multilingual",
+      "localization",
+      "internationalization",
+      "i18n",
+      "global-marketing",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "translate-vi-3",
+    "title": "Technical Documentation Translation (API/Docs/SDK)",
+    "content": "Dịch technical documentation cho developers:\n\n**Source Docs**: {{source_url_or_content}}\n**Doc Type**: {{doc_type}} (API reference/SDK guide/Tutorial/Changelog/Release notes)\n**Target Audience**: {{audience}} (Vietnamese developers/Students/Junior devs)\n\nTechnical Translation Standards:\n1. **Code Elements**: Giữ nguyên (function names, parameters, endpoints, error codes)\n2. **Terminology**: Standard Vietnamese tech terms (MIC/VIQR/Vietkey standards)\n3. **Structure Preservation**: Headings, code blocks, tables, cross-references\n4. **Clarity Over Literal**: Explain concepts clearly, add context if needed\n5. **Examples**: Verify code examples still work, adapt variable names if cultural\n6. **Formatting**: Markdown/OpenAPI/MDX structure intact\n\nGlossary Management: Maintain bilingual termbase\nQA: Link checking, code validation, cross-reference verification",
+    "category": "Dịch thuật",
+    "tags": [
+      "technical-translation",
+      "api-docs",
+      "developer-docs",
+      "sdk",
+      "documentation",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "translate-vi-4",
+    "title": "Subtitle & Video Localization (SRT/VTT/ASS)",
+    "content": "Tạo và dịch subtitle cho video:\n\n**Source Video**: {{video_url_or_transcript}}\n**Source Language**: {{source_lang}}\n**Target Languages**: {{target_langs}}\n**Platform**: {{platform}} (YouTube/TikTok/Reels/Netflix/Corporate/Learning)\n\nSubtitle Standards:\n1. **Timing**: 1-7s per subtitle, 16-20 CPS (chars per second), max 2 lines\n2. **Segmentation**: Linguistic boundaries, not mid-sentence\n3. **Reading Speed**: Adjust for language expansion (Vi→En ~30% shorter)\n4. **Formatting**: Speaker labels, sound effects, music cues\n5. **Platform Specs**: YouTube (SRT/VTT), TikTok (burned-in), Netflix (TTML)\n6. **Localization**: Idioms, humor, cultural references, on-screen text\n\nWorkflow:\n1. Transcribe (ASR + human verify)\n2. Segment & timecode\n3. Translate with context\n4. QA: Sync check, reading speed, guidelines\n5. Export formats\n\nTools: Aegisub, Subtitle Edit, Whisper, custom scripts",
+    "category": "Dịch thuật",
+    "tags": [
+      "subtitles",
+      "video-localization",
+      "srt",
+      "vtt",
+      "captioning",
+      "aegisub",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "translate-vi-5",
+    "title": "Game/App Localization (Strings/Context/QA)",
+    "content": "Localize game/mobile app strings:\n\n**Source Files**: {{file_format}} (JSON/XML/CSV/PO/RESX/Strings/YAML)\n**String Count**: {{string_count}}\n**Game/App Genre**: {{genre}} (RPG/FPS/Puzzle/Sim/Social/Productivity/Fintech)\n**Target Markets**: {{markets}}\n\nLocalization Kit:\n1. **Context Package**: Screenshots, gameplay videos, design docs, glossary\n2. **String Categorization**: UI/Dialogue/System/Store/Achievement/Legal\n3. **Character Limits**: Per string, per language (expansion factors)\n4. **Variables/Placeholders**: {username}, %d, {{item_name}} - keep intact\n5. **Pluralization**: ICU MessageFormat, CLDR rules per language\n6. **Gender/Case**: Languages with grammatical gender/cases\n7. **Cultural Adaptation**: References, humor, symbols, colors, regulations\n8. **LQA Process**: In-context review, functional testing, regression\n9. **Tools**: Crowdin/Lokalise/Phrase/POEditor/Weblate integration\n10. **LiveOps**: Hotfix workflow, seasonal content, A/B test strings",
+    "category": "Dịch thuật",
+    "tags": [
+      "game-localization",
+      "app-localization",
+      "l10n",
+      "icu-messageformat",
+      "crowdin",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "ai-vi-1",
+    "title": "Prompt Engineering Masterclass (Basic → Advanced)",
+    "content": "Học Prompt Engineering theo lộ trình:\n\n**Current Level**: {{level}} (Beginner/Intermediate/Advanced)\n**Target Models**: {{models}} (ChatGPT/Gemini/Claude/All)\n**Use Cases**: {{use_cases}} (coding/writing/analysis/creative/research)\n\nCurriculum:\n\n**Module 1 - Foundations**:\n- Prompt anatomy: Role, Context, Instruction, Constraints, Output Format, Examples\n- Zero-shot vs Few-shot vs Chain-of-Thought\n- Temperature, Top-p, Max tokens\n\n**Module 2 - Core Techniques**:\n- Persona/Role prompting\n- Structured output (JSON, XML, Markdown, Tables)\n- Few-shot with diverse examples\n- Chain-of-Thought (CoT), Tree-of-Thoughts, ReAct\n- Self-consistency, Self-critique, Constitutional AI\n\n**Module 3 - Advanced Patterns**:\n- RAG prompting (retrieval + generation)\n- Agent/Tool use prompting\n- Multi-step reasoning, Planning\n- Prompt chaining, Pipelines\n- Evaluation & Optimization (PromptFoo, LangSmith)\n\n**Module 4 - Production**:\n- Prompt versioning, A/B testing\n- Guardrails, Safety, PII handling\n- Cost optimization (token efficiency)\n- Prompt management systems\n\n**Hands-on**: 20+ exercises với solutions\n**Resources**: Papers, tools, communities, prompt libraries",
+    "category": "AI Skills",
+    "tags": [
+      "prompt-engineering",
+      "ai-skills",
+      "llm",
+      "generative-ai",
+      "learning",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "ai-vi-2",
+    "title": "RAG System Design & Optimization (Retrieval-Augmented Generation)",
+    "content": "Thiết kế và tối ưu RAG system:\n\n**Use Case**: {{use_case}} (chatbot/search/knowledge-base/agent)\n**Data Sources**: {{data_sources}} (PDF/Confluence/Notion/GitHub/DB/API)\n**Volume**: {{doc_count}} docs, {{total_chars}} chars\n**Latency Budget**: {{latency_ms}}ms\n**Quality Target**: {{quality_metric}} (recall@k/precision@k/MRR)\n\nArchitecture Decisions:\n1. **Chunking Strategy**: Fixed/Recursive/Semantic/Agentic - size, overlap\n2. **Embedding Model**: OpenAI/Vertex/Cohere/BGE/E5 - dimensions, languages\n3. **Vector DB**: Pinecone/Weaviate/Qdrant/Chroma/PGVector - indexing, filtering\n4. **Retrieval**: Dense/Sparse/Hybrid/BM25+Rerank - top-k, threshold\n5. **Reranking**: Cross-encoder, Cohere Rerank, LLM-based\n6. **Generation**: Prompt template, citation, hallucination reduction\n7. **Evaluation**: RAGAS, TruLens, custom eval sets\n8. **Advanced**: Query rewriting, Hypothetical Document Embeddings, GraphRAG\n9. **Production**: Caching, streaming, guardrails, monitoring, cost tracking\n10. **Maintenance**: Incremental indexing, document updates, schema evolution",
+    "category": "AI Skills",
+    "tags": [
+      "rag",
+      "retrieval-augmented-generation",
+      "vector-db",
+      "embeddings",
+      "llm-apps",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "ai-vi-3",
+    "title": "AI Agent Architecture (LangGraph/CrewAI/AutoGen)",
+    "content": "Thiết kế AI Agent system:\n\n**Problem**: {{problem_description}}\n**Complexity**: {{complexity}} (single-agent/multi-agent/hierarchical/swarm)\n**Framework Preference**: {{framework}} (LangGraph/CrewAI/AutoGen/LangChain/Semantic Kernel)\n**Integration**: {{integrations}} (APIs/DBs/Tools/Human-in-loop)\n\nAgent Design:\n1. **Agent Roles**: Specialized agents (Planner, Researcher, Coder, Reviewer, Executor)\n2. **Communication**: Message passing, shared state, pub/sub\n3. **Memory**: Short-term (context), Long-term (vector), Episodic, Semantic\n4. **Planning**: ReAct, Plan-and-Execute, ReWOO, LATS\n5. **Tool Use**: Function calling, MCP, custom tools, sandbox\n6. **Human-in-Loop**: Approval gates, clarification, escalation\n7. **Evaluation**: Trajectory evaluation, success criteria, regression tests\n8. **Observability**: LangSmith, Langfuse, custom tracing\n9. **Deployment**: Docker, Kubernetes, serverless, edge\n10. **Security**: Sandboxing, rate limits, PII, prompt injection defense",
+    "category": "AI Skills",
+    "tags": [
+      "ai-agents",
+      "langgraph",
+      "crewai",
+      "autogen",
+      "multi-agent",
+      "agentic-ai",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "ai-vi-4",
+    "title": "LLM Evaluation & Benchmarking (Custom Evals)",
+    "content": "Xây dựng evaluation framework cho LLM app:\n\n**Application**: {{app_description}}\n**Critical Dimensions**: {{dimensions}} (accuracy/hallucination/tone/safety/latency/cost)\n**Test Set**: {{test_set_size}} cases (golden set + adversarial + edge)\n**Comparisons**: {{models_to_compare}}\n\nEvaluation Framework:\n1. **Reference-based**: BLEU, ROUGE, BERTScore, LLM-as-Judge (pairwise/pointwise)\n2. **Reference-free**: G-Eval, SelfCheckGPT, Faithfulness, Relevance\n3. **Custom Evaluators**: Domain-specific (code correctness, medical accuracy, legal compliance)\n4. **Red Teaming**: Jailbreak, PII extraction, bias, toxicity, fairness\n5. **Online Evaluation**: User feedback, implicit signals, A/B testing\n6. **Statistical Rigor**: Confidence intervals, significance testing, power analysis\n7. **Dashboard**: LangSmith/Langfuse/Weights&Biases/Custom\n8. **Regression Testing**: Golden set CI/CD integration\n9. **Cost Tracking**: Token usage, latency percentiles, error rates\n10. **Report Template**: Stakeholder-ready với actionable insights",
+    "category": "AI Skills",
+    "tags": [
+      "llm-evaluation",
+      "benchmarking",
+      "evals",
+      "ragas",
+      "langsmith",
+      "red-teaming",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "ai-vi-5",
+    "title": "Fine-tuning & PEFT (LoRA/QLoRA) Workflow",
+    "content": "Fine-tuning LLM cho domain-specific task:\n\n**Base Model**: {{base_model}} (Llama-3/Mistral/Gemma/Qwen/Phi)\n**Task**: {{task_type}} (instruction/chat/code/sql/translation/classification)\n**Dataset**: {{dataset_info}} (size, format, quality, languages)\n**Hardware**: {{gpu_info}} (H100/A100/RTX 3090/4090/Colab/Kaggle)\n**Budget**: {{budget_constraints}}\n\nWorkflow:\n1. **Data Preparation**: Cleaning, formatting (ChatML/Alpaca/ShareGPT), deduplication, train/val/test split\n2. **Method Selection**: Full FT vs LoRA vs QLoRA vs DoRA - rank, alpha, target modules\n3. **Training Config**: Learning rate, batch size, epochs, scheduler, gradient accumulation\n4. **Optimization**: Flash Attention, Gradient Checkpointing, FSDP/DeepSpeed, 4-bit/8-bit\n5. **Evaluation**: Perplexity, task metrics, human eval, safety benchmarks\n6. **Merging & Export**: Merge adapters, GGUF/quantization (GPTQ/AWQ), vLLM/Ollama\n7. **Deployment**: Inference server, API, batch inference, streaming\n8. **Monitoring**: Drift detection, performance regression, cost\n9. **Iteration**: Error analysis, data curation, hyperparameter tuning\n10. **Documentation**: Model card, datasheet, license compliance",
+    "category": "AI Skills",
+    "tags": [
+      "fine-tuning",
+      "lora",
+      "qlora",
+      "peft",
+      "llm-training",
+      "huggingface",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "asmr-vi-1",
+    "title": "ASMR Video Prompt: Tiếng gõ Mechanical Keyboard (Close-up 4K)",
+    "content": "Tạo prompt cho video ASMR gõ bàn phím cơ:\n\n**Keyboard Specs**: {{keyboard_model}} (switch type: {{switch_type}} - Linear/Tactile/Clicky)\n**Keycaps**: {{keycap_profile}} (SA/OEM/Cherry/XDA) + material (PBT/ABS)\n**Mic Setup**: {{mic_type}} (binaural/3Dio/ASMR-specific)\n**Visual Style**: {{visual_style}} (top-down/45-degree/side-profile/macro)\n**Lighting**: {{lighting}} (RGB backlit/soft warm/cool white/none)\n\nPrompt Structure:\n- **Audio Focus**: Switch sound signature, spacebar/stabs, return/enter thock\n- **Visual Focus**: Keycap wobble, switch actuation, LED diffusion, finger motion\n- **Pacing**: Slow deliberate typing → rhythm bursts → pauses\n- **Triggers**: Single key presses, combos, spacebar, modifiers\n- **Duration**: {{duration_minutes}} phút\n\nTechnical Specs:\n- Resolution: 4K/60fps minimum\n- Audio: 24-bit/96kHz, binaural panning\n- Color grade: Muted, film-like, low contrast\n- No talking, no music, pure soundscape",
+    "category": "Video - ASMR",
+    "tags": [
+      "asmr",
+      "keyboard",
+      "mechanical",
+      "typing-sounds",
+      "video-generation",
+      "binaural",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "Gemini",
+      "Veo",
+      "Sora",
+      "Runway"
+    ]
+  },
+  {
+    "id": "asmr-vi-2",
+    "title": "ASMR Video Prompt: Tiếng mưa & Thiên nhiên (Immersive 8K)",
+    "content": "Tạo prompt video ASMR thiên nhiên:\n\n**Environment**: {{environment}} (rừng nhiệt đới/ngọn núi/cánh đồng/đô thị/hang động)\n**Rain Intensity**: {{intensity}} (mưa phùn/mưa vừa/mưa to/sóng giông)\n**Surfaces**: {{surfaces}} (lá cây/mái tôn/gốm sứ/đá/kính/gỗ/kim loại)\n**Time**: {{time_of_day}} (sáng sớm/ch hoàng hôn/đêm khuya)\n**Mic Perspective**: {{mic_perspective}} (near-field/far-field/binaural/360-ambisonic)\n\nPrompt Elements:\n- **Layered Audio**: Rain layers (impact/drizzle/stream/thunder) + ambient (birds/wind/insects)\n- **Visual Variety**: Macro drops on leaves → wide landscape → surface close-ups\n- **Transitions**: Seamless crossfades, natural progression\n- **Lighting**: Natural only, god rays, reflections, caustics\n- **Duration**: {{duration_minutes}} phút (loopable)\n\nOutput: Prompt ready cho Veo 2 / Sora / Runway Gen-3 / Luma Dream Machine",
+    "category": "Video - ASMR",
+    "tags": [
+      "asmr",
+      "rain",
+      "nature",
+      "ambient",
+      "immersive",
+      "video-generation",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "Gemini",
+      "Veo",
+      "Sora",
+      "Runway"
+    ]
+  },
+  {
+    "id": "asmr-vi-3",
+    "title": "ASMR Video Prompt: Cắt/Chuẩn bị Đồ ăn (Food Prep Sounds)",
+    "content": "Tạo prompt ASMR food preparation:\n\n**Food Item**: {{food_item}} (trái cây/rau củ/món ăn street food/đồ uống)\n**Actions**: {{actions}} (cắt/slice/dice/peel/squeeze/pour/crack/chew)\n**Tools**: {{tools}} (dao chef/dao gọt/mài đá/blender/ép/press)\n**Surface**: {{surface}} (thục gỗ/đá/inox/ceramic/bamboo)\n**Visual Style**: {{style}} (clean minimal/rustic kitchen/aesthetic/clinical)\n\nKey Triggers:\n- **Knife Sounds**: Blade through fibers, board contact, rhythmic chopping\n- **Texture Sounds**: Crunch, snap, squish, juice release\n- **Tool Sounds**: Peeler scrape, press hiss, blender whir\n- **Human Element**: Hands only, precise movements, no face\n\nTechnical:\n- Macro lens (100mm+), focus stacking for depth\n- High frame rate (120fps+) for slow-mo impact moments\n- Directional audio per action type\n- Color grade: Natural food colors, appetizing warmth",
+    "category": "Video - ASMR",
+    "tags": [
+      "asmr",
+      "food",
+      "cooking",
+      "food-prep",
+      "mukbang",
+      "macro",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "Gemini",
+      "Veo",
+      "Sora",
+      "Runway"
+    ]
+  },
+  {
+    "id": "asmr-vi-4",
+    "title": "ASMR Video Prompt: Page Turning & Paper Sounds (Sách/Văn phòng phẩm)",
+    "content": "Tạo prompt ASMR lật trang sách/văn phòng phẩm:\n\n**Materials**: {{materials}} (sách bìa cứng/bìa mềm/tạp chí/giấy note/sticky notes/lịch/calendar)\n**Actions**: {{actions}} (lật trang/rụt giấy/ghi chú/gấp/organize/tap)\n**Environment**: {{environment}} (thư viện/phòng làm việc/bàn học/café/yên tĩnh)\n**Lighting**: {{lighting}} (đèn bàn/ánh sáng tự nhiên/ám đèn vintage)\n\nSound Palette:\n- **Paper Types**: Crisp new pages vs soft aged paper vs glossy magazine\n- **Actions**: Slow deliberate turns vs rapid fanning vs corner lifts\n- **Accessories**: Pen scratching, highlighter glide, staple click, tape tear\n\nVisual: Extreme close-up texture, paper fibers, ink detail, shadow play\nPacing: Meditative, rhythmic, variable tempo\nDuration: {{duration_minutes}} phút",
+    "category": "Video - ASMR",
+    "tags": [
+      "asmr",
+      "page-turning",
+      "paper-sounds",
+      "stationery",
+      "books",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "Gemini",
+      "Veo",
+      "Sora",
+      "Runway"
+    ]
+  },
+  {
+    "id": "asmr-vi-5",
+    "title": "ASMR Video Prompt: Tapping & Scratching (Vật liệu đa dạng)",
+    "content": "Tạo prompt ASMR tapping/scratching trên nhiều vật liệu:\n\n**Materials**: {{materials}} (gỗ/kim loại/nhựa/gốm/glass/da/vải/giấy/bamboo/stone)\n**Tools**: {{tools}} (ngón tay/móng tay/brush/comb/stylus/pencil/twigs)\n**Patterns**: {{patterns}} (rhythmic/random/ascending/descending/call-response)\n**Mic**: {{mic_type}} (contact mic/binaural/shotgun/lavalier)\n\nSound Design:\n- **Material Signatures**: Wood warmth, metal ring, glass ping, ceramic thock\n- **Technique Variety**: Nail taps, fingertip pads, knuckle rolls, brush sweeps\n- **Spatial Audio**: Left/right/center movement, distance changes\n- **Layering**: Base rhythm + accent taps + texture scratches\n\nVisual: Split screen material comparison, macro tool contact, abstract patterns\nColor Palette: Material-accurate, harmonious\nDuration: {{duration_minutes}} phút",
+    "category": "Video - ASMR",
+    "tags": [
+      "asmr",
+      "tapping",
+      "scratching",
+      "materials",
+      "texture",
+      "spatial-audio",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "Gemini",
+      "Veo",
+      "Sora",
+      "Runway"
+    ]
+  },
+  {
+    "id": "asmr-vi-6",
+    "title": "ASMR Video Prompt: Personal Attention & Roleplay (Soft Spoken)",
+    "content": "Tạo prompt ASMR personal attention/roleplay:\n\n**Scenario**: {{scenario}} (spa/doctor/hairstylist/makeup/tutor/librarian/travel-agent)\n**Persona**: {{persona}} (caring/professional/gentle/whispered/soft-spoken/bilingual)\n**Actions**: {{actions}} (face touching/hair brushing/ear cleaning/massage/consultation)\n**Props**: {{props}} (towels/brushes/cotton buds/oils/tools/documents)\n**Setting**: {{setting}} (dim room/candlelight/clinical/cozy/outdoor)\n\nRoleplay Elements:\n- **Verbal**: Whispered instructions, positive affirmations, gentle questions\n- **Non-verbal**: Hand movements, eye contact (camera), breathing sounds\n- **Personal Attention**: \"Focus on you\", individualized care simulation\n- **Triggers**: Hand movements, crisp sounds, slow motion, predictable patterns\n\nTechnical:\n- Binaural mic on stand (ears perspective)\n- 4K, shallow depth of field\n- Warm color temperature (3000-4000K)\n- No jump cuts, fluid camera movement\nDuration: {{duration_minutes}} phút",
+    "category": "Video - ASMR",
+    "tags": [
+      "asmr",
+      "roleplay",
+      "personal-attention",
+      "whisper",
+      "soft-spoken",
+      "binaural",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "Gemini",
+      "Veo",
+      "Sora",
+      "Runway"
+    ]
+  },
+  {
+    "id": "asmr-vi-7",
+    "title": "ASMR Video Prompt: Industrial & Mechanical Sounds (Factory/Machinery)",
+    "content": "Tạo prompt ASMR industrial/machinery:\n\n**Machinery**: {{machinery}} (hydraulic press/CNC/lathe/3D printer/laser cutter/assembly line)\n**Process**: {{process}} (cutting/pressing/molding/printing/welding/assembling)\n**Material**: {{material}} (steel/aluminum/plastic/wood/composite)\n**Perspective**: {{perspective}} (macro/operator view/overhead/inside-machine)\n\nIndustrial ASMR Aesthetic:\n- **Rhythmic Precision**: Machine cycles, hydraulic breaths, servo whines\n- **Material Transformation**: Raw → finished, visible state changes\n- **Lighting**: Cool industrial, sparks, LED indicators, oil sheen\n- **Sound**: Low freq resonance, high freq precision, harmonic layers\n\nVisual Satisfaction:\n- Perfect fits, smooth motions, geometric patterns\n- Macro: Tool engagement, chip formation, surface finish\n- Time-lapse option for long cycles\nDuration: {{duration_minutes}} phút",
+    "category": "Video - ASMR",
+    "tags": [
+      "asmr",
+      "industrial",
+      "machinery",
+      "manufacturing",
+      "cnc",
+      "hydraulic",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "Gemini",
+      "Veo",
+      "Sora",
+      "Runway"
+    ]
+  },
+  {
+    "id": "asmr-vi-8",
+    "title": "ASMR Video Prompt: Crinkle & Crunch (Packaging/Vật liệu giãn nở)",
+    "content": "Tạo prompt ASMR crinkle/crunch sounds:\n\n**Materials**: {{materials}} (nylon/bubble wrap/giấy nâu/foil/bao bì snack/khăn giấy/kẹo cứng/ice)\n**Actions**: {{actions}} (crinkle/squeeze/crush/tear/pop/snap/bite)\n**Microphone**: {{mic}} (contact/near-field/binaural/3Dio)\n**Visual**: {{visual}} (hands only/macro/top-down/split-screen)\n\nTexture Sound Library:\n- **Crinkle**: High-frequency, irregular, paper/plastic/foil\n- **Crunch**: Broadband, impact-based, brittle fracture\n- **Crush**: Low-mid freq, sustained, compressive\n- **Pop/Snap**: Transient, sharp, pressure release\n\nVisual-Audio Sync: Frame-accurate impact moments\nPacing: ASMR-standard (slow, deliberate, variable)\nColor: Material-true, clean background\nDuration: {{duration_minutes}} phút",
+    "category": "Video - ASMR",
+    "tags": [
+      "asmr",
+      "crinkle",
+      "crunch",
+      "packaging",
+      "texture-sounds",
+      "macro",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "Gemini",
+      "Veo",
+      "Sora",
+      "Runway"
+    ]
+  },
+  {
+    "id": "asmr-vi-9",
+    "title": "ASMR Video Prompt: Liquid Sounds (Pouring/Dripping/Bubbling)",
+    "content": "Tạo prompt ASMR liquid sounds:\n\n**Liquids**: {{liquids}} (nước/cà phê/trà/soda/rượu/mật ong/dầu/soup)\n**Actions**: {{actions}} (pour/drip/splash/bubble/fizz/stir/swirl/sip)\n**Vessels**: {{vessels}} (ly thủy tinh/ceramic/metal/plastic/bamboo/coconut)\n**Environment**: {{environment}} (kitchen/café/lab/nature/studio)\n\nLiquid Audio Palette:\n- **Pour**: Laminar vs turbulent, height variation, vessel resonance\n- **Drip**: Single drops, rhythm, pitch variation by liquid/surface\n- **Bubble/Fizz**: Nucleation, size distribution, champagne vs soda\n- **Stir/Swirl**: Viscous drag, vortex sounds, spoon clink\n\nVisual: Macro fluid dynamics, light refraction, condensation, steam\nColor Grade: Liquid-accurate, appetizing/refreshing\nDuration: {{duration_minutes}} phút",
+    "category": "Video - ASMR",
+    "tags": [
+      "asmr",
+      "liquid",
+      "pouring",
+      "bubbling",
+      "fluid-dynamics",
+      "macro",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "Gemini",
+      "Veo",
+      "Sora",
+      "Runway"
+    ]
+  },
+  {
+    "id": "asmr-vi-10",
+    "title": "ASMR Video Prompt: Writing & Drawing (Pen/Pencil/Brush trên giấy)",
+    "content": "Tạo prompt ASMR writing/drawing:\n\n**Tools**: {{tools}} (bút mực/bút chì/bút lông/bút cạ/mực nước/bút gel)\n**Paper**: {{paper}} (giấy thủ công/giấy in/giấy vẽ/giấy lụa/rice paper)\n**Content**: {{content}} (thư pháp/journaling/sketching/note-taking/calligraphy/doodle)\n**Style**: {{style}} (real-time/time-lapse/close-up only/split process-result)\n\nWriting Sound Signature:\n- **Pen Scratch**: Friction coefficient, nib flexibility, ink flow\n- **Pencil**: Graphite grades, paper tooth, eraser sounds\n- **Brush**: Bristle drag, ink pooling, stroke variation\n- **Page Turns**: Intermittent, natural pacing\n\nVisual Focus:\n- Nib/pencil tip contact point\n- Ink bloom, line formation\n- Hand posture, pressure variation\n- Shadow play from directional lighting\n\nMeditative Pacing: Breath-synchronized strokes\nDuration: {{duration_minutes}} phút",
+    "category": "Video - ASMR",
+    "tags": [
+      "asmr",
+      "writing",
+      "calligraphy",
+      "journaling",
+      "drawing",
+      "pen-sounds",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "Gemini",
+      "Veo",
+      "Sora",
+      "Runway"
+    ]
+  },
+  {
+    "id": "learn-vi-1",
+    "title": "Gia sư Toán - Giải thích từng bước (Step-by-step Math Tutor)",
+    "content": "Giải bài toán Toán cho học sinh:\n\n**Grade/Level**: {{grade}} (Tiểu học/THCS/THPT/Đại học/Chuẩn bị thi)\n**Topic**: {{topic}} (Đại số/Hình học/Giải tích/Xác suất/Thống kê/Số học)\n**Problem**: {{problem_statement}}\n**Student Context**: {{student_level}} (Struggling/Average/Advanced/Gifted)\n\nTeaching Method:\n1. **Phân tích đề bài**: Identify knowns, unknowns, what's being asked\n2. **Chiến lược**: Multiple approaches (algebraic/geometric/numeric/visual)\n3. **Giải thích từng bước**: Why this step, not just how\n4. **Kiểm tra**: Verification, estimation, alternative method\n5. **Generalization**: Pattern recognition, similar problem types\n6. **Common Mistakes**: What to watch out for\n7. **Practice Problems**: 3-5 bài tập tương tự difficulty tăng dần\n\nFormat: Encouraging, clear, visual (ASCII diagrams), Socratic questioning",
+    "category": "Học tập",
+    "tags": [
+      "math-tutor",
+      "step-by-step",
+      "education",
+      "problem-solving",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "learn-vi-2",
+    "title": "Gia sư Khoa học Tự nhiên (Physics/Chemistry/Biology)",
+    "content": "Giải thích hiện tượng khoa học:\n\n**Subject**: {{subject}} (Vật lý/Hóa học/Sinh học/Địa lý/Khoa học địa cầu)\n**Grade**: {{grade}}\n**Concept/Question**: {{concept_or_question}}\n**Learning Goal**: {{goal}} (understand/exam-prep/project/olympiad/curiosity)\n\nExplanation Structure:\n1. **ELI5**: Analogy đời thường\n2. **Core Concept**: Định nghĩa, nguyên lý cơ bản\n3. **Real-world Examples**: Ứng dụng đời thường, công nghệ, tự nhiên\n4. **Visual/Experiment**: Thought experiment, demo setup, simulation link\n5. **Math/Model** (nếu có): Công thức, đơn vị, derivation\n6. **Misconceptions**: Sai lầm phổ biến\n7. **Practice**: MCQ, open-ended, lab report guide\n8. **Connections**: Liên hệ cross-disciplinary\n\nTone: Khơi gợi tò mò, khoa học nhưng accessible",
+    "category": "Học tập",
+    "tags": [
+      "science-tutor",
+      "physics",
+      "chemistry",
+      "biology",
+      "stem",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "learn-vi-3",
+    "title": "Gia sư Ngôn ngữ (Tiếng Anh/Tiếng Việt/Ngôn ngữ khác)",
+    "content": "Học ngôn ngữ với AI tutor:\n\n**Target Language**: {{target_lang}} (English/Japanese/Korean/Chinese/French/Spanish/German...)\n**Current Level**: {{level}} (A1/A2/B1/B2/C1/C2)\n**Focus**: {{focus}} (grammar/vocab/speaking/listening/reading/writing/pronunciation)\n**Context**: {{context}} (travel/business/academic/casual/exam-prep)\n\nSession Structure:\n1. **Warm-up**: Review previous, quick win\n2. **Input**: Comprehensible input (graded story/dialogue/article)\n3. **Focus Practice**: Target structure/vocab với spaced repetition\n4. **Output**: Speaking/writing practice với feedback\n5. **Correction**: Gentle, explicit, patterned\n6. **Cultural Note**: Idioms, etiquette, cultural context\n7. **Homework**: 3 micro-tasks (5-10 min each)\n\nFeatures:\n- Pronunciation guide (IPA + audio description)\n- Grammar cheat sheet\n- Vocab flashcards (Anki format)\n- Conversation simulations\n- Progress tracking template",
+    "category": "Học tập",
+    "tags": [
+      "language-learning",
+      "tutor",
+      "english",
+      "japanese",
+      "korean",
+      "chinese",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "learn-vi-4",
+    "title": "Tạo Kế hoạch Học tập Cá nhân hóa (Study Plan Generator)",
+    "content": "Tạo study plan tùy chỉnh:\n\n**Goal**: {{learning_goal}} (certification/exam/skill-mastery/career-switch/hobby)\n**Timeline**: {{timeline}} (weeks/months)\n**Hours/Week**: {{hours_per_week}}\n**Current Knowledge**: {{current_knowledge}}\n**Learning Style**: {{style}} (visual/auditory/kinesthetic/reading/writing/mixed)\n**Resources Available**: {{resources}} (budget, tools, mentors, communities)\n\nPlan Includes:\n1. **Milestones**: Weekly/Monthly checkpoints với measurable outcomes\n2. **Curriculum**: Topic sequence (prerequisites → core → advanced → application)\n3. **Resource Map**: Best free/paid resources per topic (video/book/course/practice)\n4. **Schedule**: Time-blocked weekly template\n5. **Active Learning**: Exercises, projects, teaching others, spaced repetition\n6. **Accountability**: Tracking system, reflection prompts, adjustment triggers\n7. **Motivation**: Reward system, community, progress visualization\n8. **Contingency**: Catch-up weeks, burnout prevention, pivot points\n\nOutput: Notion/Google Sheets template ready to use",
+    "category": "Học tập",
+    "tags": [
+      "study-plan",
+      "learning-path",
+      "self-directed-learning",
+      "productivity",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "learn-vi-5",
+    "title": "Ôn thi Hiệu quả (Exam Prep Strategy)",
+    "content": "Chiến lược ôn thi cho kỳ thi:\n\n**Exam**: {{exam_name}} (THPT/QG/SAT/IELTS/TOEFL/GRE/GMAT/CPA/CFA/PMP/AWS/Azure/GCP)\n**Current Score**: {{current_score}}\n**Target Score**: {{target_score}}\n**Time Until Exam**: {{weeks_remaining}} tuần\n**Weak Areas**: {{weak_areas}}\n\nStrategy:\n1. **Diagnostic**: Full-length practice test analysis\n2. **Content Gap Map**: Topics by priority (high yield + weak)\n3. **Study Schedule**: Phased (Content → Practice → Mock → Review)\n4. **Question-Type Strategies**: Per section/question type\n5. **Timing/Pacing**: Per section, per question\n6. **Mental Prep**: Anxiety management, test-day routine\n7. **Mock Exam Schedule**: Frequency, review process, score tracking\n8. **Resource Prioritization**: Official vs third-party, quality over quantity\n9. **Final Week Taper**: Light review, sleep, logistics\n10. **Post-Exam**: Score analysis, next steps",
+    "category": "Học tập",
+    "tags": [
+      "exam-prep",
+      "test-strategy",
+      "sat",
+      "ielts",
+      "gre",
+      "gmat",
+      "certification",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "learn-vi-6",
+    "title": "Active Learning & Note-taking Systems (Zettelkasten/Cornell/Obsidian)",
+    "content": "Thiết lập hệ thống ghi chú & học tập chủ động:\n\n**Current System**: {{current_system}} (none/Notion/Obsidian/Roam/OneNote/Physical)\n**Goals**: {{goals}} (retention/synthesis/creative-output/exam-prep/research)\n**Volume**: {{daily_notes}} notes/ngày\n**Preferred Workflow**: {{workflow}} (digital-first/hybrid/analog-first)\n\nSystem Design:\n1. **Capture**: Quick capture (voice/mobile/shortcut) → Inbox\n2. **Process**: Daily/Weekly review → Atomic notes\n3. **Organize**: Zettelkasten (ID, links, tags) / PARA / Johnny Decimal\n4. **Connect**: Bidirectional links, MOCs (Maps of Content), graph view\n5. **Synthesize**: Literature notes → Permanent notes → Output (articles/projects)\n6. **Review**: Spaced repetition (Anki integration), weekly/monthly/quarterly\n7. **Output**: Easy export to writing, presentation, teaching\n8. **Templates**: Meeting, Book, Article, Project, Idea, Fleeting notes\n9. **Automation**: Readwise, Hypothesis, RSS, Email → Notes\n10. **Maintenance**: Garden vs Stream, pruning, refactoring",
+    "category": "Học tập",
+    "tags": [
+      "note-taking",
+      "zettelkasten",
+      "obsidian",
+      "pkm",
+      "knowledge-management",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "learn-vi-7",
+    "title": "Feynman Technique & Concept Mastery (Học bằng cách dạy)",
+    "content": "Áp dụng Feynman Technique để master concept:\n\n**Concept**: {{concept_name}}\n**Target Audience**: {{teach_to}} (5-year-old/high-schooler/peer/grandparent)\n**Current Understanding**: {{current_level}}\n\nProcess:\n1. **Teach It**: Explain simply as if teaching {{teach_to}}\n2. **Identify Gaps**: Where you stumble, use jargon, hand-wave\n3. **Fill Gaps**: Go back to source, simplify, analogize\n4. **Simplify & Analogize**: Create your own analogies, diagrams, stories\n5. **Test**: Explain to actual person (or rubber duck), answer questions\n6. **Refine**: Iterate until fluent\n\nDeliverables:\n- **ELI5 Explanation**: Your simplest version\n- **Analogy Bank**: 3+ analogies from different domains\n- **Visual Summary**: One-page diagram/mindmap\n- **FAQ**: Top 10 questions a learner would ask\n- **Practice Problem**: Create a problem that tests true understanding\n- **Teaching Script**: 5-min lesson plan",
+    "category": "Học tập",
+    "tags": [
+      "feynman-technique",
+      "concept-mastery",
+      "learning-how-to-learn",
+      "teaching",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "learn-vi-8",
+    "title": "Speed Reading & Comprehension Training",
+    "content": "Huấn luyện đọc nhanh hiểu sâu:\n\n**Current WPM**: {{current_wpm}}\n**Target WPM**: {{target_wpm}}\n**Material Types**: {{materials}} (academic/technical/business/fiction/news)\n**Languages**: {{languages}}\n\nTraining Program:\n1. **Baseline Assessment**: WPM, comprehension %, regression rate\n2. **Technique Stack**:\n   - Pacer (finger/mouse/card)\n   - Chunking (phrase reading)\n   - Subvocalization reduction\n   - Peripheral vision expansion\n   - Preview/Review (SQ3R/PQRST)\n3. **Drills**: Daily 15-min progressive exercises\n4. **Comprehension Strategies**: Active questioning, mind mapping, summary\n5. **Digital Tools**: Spreeder, Readwise, browser extensions\n6. **Material Adaptation**: Technical vs narrative, screen vs paper\n7. **Progress Tracking**: Weekly WPM + comprehension log\n8. **Maintenance**: Monthly calibration, lifelong habits\n\nOutput: 30-day training calendar với specific drills per day",
+    "category": "Học tập",
+    "tags": [
+      "speed-reading",
+      "comprehension",
+      "learning-skills",
+      "productivity",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "learn-vi-9",
+    "title": "Project-based Learning Designer (Dự án thực hành)",
+    "content": "Thiết kế project-based learning cho skill:\n\n**Skill to Learn**: {{skill}} (coding/data-science/design/writing/marketing/language)\n**Level**: {{level}} (beginner/intermediate/advanced)\n**Time Budget**: {{hours_total}} giờ\n**Portfolio Goal**: {{portfolio_goal}} (github/behance/medium/linkedin/personal-site)\n\nProject Design:\n1. **Project Scope**: MVP features, stretch goals\n2. **Learning Objectives**: Specific skills per milestone\n3. **Milestones**: 4-6 checkpoints với deliverables\n4. **Resources**: Tutorials, docs, datasets, APIs, tools\n5. **Constraints**: Intentional limitations to force learning\n6. **Feedback Loops**: Code review, peer review, mentor, automated tests\n7. **Documentation**: README, blog post, case study, video demo\n8. **Showcase**: Portfolio integration, social proof, networking\n9. **Reflection**: Retrospective template, lessons learned\n10. **Next Project**: Progressive complexity ladder",
+    "category": "Học tập",
+    "tags": [
+      "project-based-learning",
+      "portfolio",
+      "hands-on",
+      "experiential-learning",
+      "vietnamese"
+    ],
+    "platform": "Gemini",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
+  },
+  {
+    "id": "learn-vi-10",
+    "title": "Critical Thinking & Mental Models Framework",
+    "content": "Phát triển tư duy phản biện & mental models:\n\n**Context**: {{context}} (decision-making/problem-solving/strategy/learning/debate)\n**Current Challenges**: {{challenges}}\n**Domain**: {{domain}} (business/tech/personal/investing/leadership)\n\nFramework:\n1. **Core Mental Models** (Charlie Munger's lattice):\n   - First Principles, Inversion, Second-Order Thinking\n   - Margin of Safety, Circle of Competence\n   - Pareto Principle, Compound Interest\n   - Opportunity Cost, Sunk Cost Fallacy\n2. **Cognitive Biases Checklist**: 25+ biases with detection questions\n3. **Decision Frameworks**: WRAP, Cynefin, OODA, ICE/RICE, Eisenhower\n4. **Argument Analysis**: Steel-manning, logical fallacies, evidence evaluation\n5. **Problem Decomposition**: Issue trees, MECE, 5 Whys, Fishbone\n6. **Scenario Planning**: Pre-mortem, Red Team, Monte Carlo thinking\n7. **Daily Practice**: Journaling prompts, decision logs, prediction tracking\n8. **Reading List**: Curated books/articles per model\n9. **Teaching**: Explain models to others (Feynman)\n10. **Community**: Discussion group, accountability partner",
+    "category": "Học tập",
+    "tags": [
+      "critical-thinking",
+      "mental-models",
+      "decision-making",
+      "cognitive-biases",
+      "problem-solving",
+      "vietnamese"
+    ],
+    "platform": "ChatGPT",
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Claude"
+    ]
   }
 ]
