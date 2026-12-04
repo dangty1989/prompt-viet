@@ -35,4 +35,12 @@ export const siteLinks = {
   inspiration: "https://github.com/f/prompts.chat",
 }
 
+
+/** Link affiliate cho các công cụ support stack (n8n, Hermes...). */
+/** Hostinger - hosting cho n8n/Hermes/AI Agent stacks. */
+export const affiliateLinks = {
+  /** Hostinger - hosting cho n8n/Hermes/AI Agent stacks. */
+  hostinger: (str(process.env.NEXT_PUBLIC_AFFILIATE_HOSTINGER_URL) || "https://www.hostg.xyz/SHKPu").replace(/\/+$/, ""),
+}
+
 export const isPlaceholderLink = (href: string): boolean => !href || PLACEHOLDER.test(href)

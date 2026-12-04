@@ -1,11 +1,12 @@
 "use client"
 
-import { Heart, Coffee, QrCode, Copy, Check, Banknote, Smartphone, Info } from "lucide-react"
+import { Heart, Coffee, QrCode, Copy, Check, Banknote, Smartphone, Info, Server } from "lucide-react"
 import { Github } from "@/components/CustomIcons"
 import { useState } from "react"
 import { cn, copyText } from "@/lib/utils"
 import { ContactInfo } from "./ContactInfo"
 import { QRCodeItem } from "./QRCodeItem"
+import { affiliateLinks } from "@/config/site"
 import {
   donateBank,
   donateLinks,
@@ -69,6 +70,16 @@ export function SupportSection() {
                 actionLabel="Ủng hộ ngay"
                 actionHref={donateLinks.koFi}
                 variant="destructive"
+              />
+            )}
+            {affiliateLinks.hostinger && (
+              <SupportCard
+                icon={Server}
+                title="Hostinger VPS"
+                description="Hosting VN cho n8n/Hermes/AI Agent"
+                actionLabel="Xem gói Hostinger"
+                actionHref={affiliateLinks.hostinger}
+                variant="success"
               />
             )}
             {bankReady && (

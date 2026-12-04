@@ -1,6 +1,6 @@
 "use client"
 
-import { Search, Filter, Sparkles, MessageSquare, ArrowRight, Heart, ExternalLink, BookOpen } from "lucide-react"
+import { Search, Filter, Sparkles, MessageSquare, ArrowRight, Heart, ExternalLink, BookOpen, Server } from "lucide-react"
 import { Github } from "@/components/CustomIcons"
 import { useState, useMemo, useCallback, useEffect } from "react"
 import Link from "next/link"
@@ -9,7 +9,7 @@ import { SearchFilter } from "@/components/SearchFilter"
 import { PromptCard } from "@/components/PromptCard"
 import { ContactInfo } from "@/components/ContactInfo"
 import { SupportSection } from "@/components/SupportSection"
-import { siteLinks, siteUrl } from "@/config/site"
+import { siteLinks, siteUrl, affiliateLinks } from "@/config/site"
 
 const ITEMS_PER_PAGE = 50
 
@@ -235,6 +235,31 @@ export default function Home() {
                 Ủng hộ dự án
               </Link>
             </div>
+            {affiliateLinks.hostinger && (
+              <div className="mt-8 animate-in delay-4">
+                <h3 className="text-sm font-medium text-muted-foreground mb-4 flex items-center gap-2">
+                  <Server className="w-4 h-4" />
+                  Công cụ tôi dùng để chạy n8n & AI Agent
+                </h3>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-xl">
+                  <a
+                    href={affiliateLinks.hostinger}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group card p-4 border-border hover:border-[rgb(var(--color-primary))] transition-colors flex items-center gap-3"
+                  >
+                    <div className="w-10 h-10 rounded-lg bg-[rgb(var(--color-primary)/0.1)] flex items-center justify-center text-primary group-hover:bg-[rgb(var(--color-primary))] group-hover:text-primary-foreground transition-colors">
+                      <Server className="w-5 h-5" />
+                    </div>
+                    <div className="text-left">
+                      <p className="font-medium text-foreground text-sm">Hostinger</p>
+                      <p className="text-xs text-muted-foreground">Hosting VN cho n8n, Hermes, 9Router</p>
+                    </div>
+                    <ExternalLink className="w-4 h-4 text-muted-foreground group-hover:text-primary ml-auto transition-colors" />
+                  </a>
+                </div>
+              </div>
+            )}
             <div className="flex flex-wrap items-center gap-6 text-muted-foreground text-sm animate-in delay-4">
               {siteLinks.githubRepo && (
                 <span className="flex items-center gap-2">

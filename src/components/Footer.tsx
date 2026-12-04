@@ -1,8 +1,8 @@
-import { Heart, Coffee, Sparkles } from "lucide-react"
+import { Heart, Coffee, Sparkles, Server } from "lucide-react"
 import { ContactInfo } from "./ContactInfo"
 import Link from "next/link"
 import { donateLinks } from "@/config/donate"
-import { siteLinks } from "@/config/site"
+import { siteLinks, affiliateLinks } from "@/config/site"
 import contact from "@/data/contact.json"
 
 const githubRepo = (() => {
@@ -44,6 +44,12 @@ export function Footer() {
               {githubRepo && (
                 <a href={githubRepo} target="_blank" rel="noopener noreferrer" className="block text-muted-foreground hover:text-gray-900 dark:hover:text-gray-100 text-sm transition-colors">
                   Mã nguồn trên GitHub
+                </a>
+              )}
+              {affiliateLinks.hostinger && (
+                <a href={affiliateLinks.hostinger} target="_blank" rel="noopener noreferrer" className="block text-muted-foreground hover:text-gray-900 dark:hover:text-gray-100 text-sm transition-colors flex items-center gap-1">
+                  <Server className="w-4 h-4" />
+                  Hostinger VPS (Affiliate)
                 </a>
               )}
             </nav>
